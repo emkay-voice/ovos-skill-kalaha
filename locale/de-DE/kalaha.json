@@ -1,0 +1,161 @@
+{
+ "lang": "de",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "das kalahaspiel"
+ ],
+ "levels": {
+  "easy": [
+   "leicht",
+   "einfach",
+   "für kinder"
+  ],
+  "hard": [
+   "schwer",
+   "schwierig"
+  ]
+ },
+ "stones": {
+  "3": [
+   "drei steinen",
+   "3 steinen"
+  ],
+  "4": [
+   "vier steinen",
+   "4 steinen"
+  ],
+  "5": [
+   "fünf steinen",
+   "5 steinen"
+  ],
+  "6": [
+   "sechs steinen",
+   "6 steinen"
+  ]
+ },
+ "emkay_first": [
+  "du fängst an",
+  "du beginnst",
+  "emkay fängt an"
+ ],
+ "help": [
+  "hilfe",
+  "wie spielt man",
+  "was muss ich tun"
+ ],
+ "score_q": [
+  "spielstand",
+  "wie steht es",
+  "wer führt",
+  "punkte"
+ ],
+ "repeat": [
+  "wiederhole",
+  "sag das nochmal",
+  "was hast du gemacht",
+  "was war dein zug",
+  "dein zug"
+ ],
+ "count_q": [
+  "wie viele sind in",
+  "wie viele steine sind in",
+  "wie viele in"
+ ],
+ "quit": [
+  "hör auf zu spielen",
+  "spiel beenden",
+  "ich will aufhören",
+  "spiel pausieren",
+  "stopp das spiel"
+ ],
+ "restart": [
+  "von vorne",
+  "neu anfangen",
+  "neues spiel"
+ ],
+ "rules_q": [
+  "zeig die regeln",
+  "was sind die regeln",
+  "die regeln",
+  "regeln"
+ ],
+ "rules_heading": "Regeln",
+ "rules_page": [
+  "Zwei Reihen mit sechs Mulden und an jedem Ende eine Kalaha. Deine Mulden sind 1 bis 6, von links nach rechts auf deiner Seite; Emkays sind 7 bis 12 auf der anderen Seite.",
+  "Nimm alle Steine aus einer deiner Mulden und verteile sie einzeln in die nächsten Mulden rund ums Brett - auch in deine eigene Kalaha, aber nie in Emkays.",
+  "Landet der letzte Stein in deiner eigenen Kalaha, bist du noch einmal dran.",
+  "Landet der letzte Stein in einer leeren Mulde auf deiner Seite und liegen gegenüber Steine, kommen sie und der letzte Stein in deine Kalaha.",
+  "Ist eine Seite leer, ist das Spiel vorbei: die übrigen Steine gehören dem, auf dessen Seite sie liegen. Die meisten Steine gewinnen.",
+  "Auf einem echten Brett: verteile Emkays Steine, wie es sagt - der Bildschirm zeigt, wohin jeder Stein kommt."
+ ],
+ "say": {
+  "intro": "Willkommen bei Kalaha!",
+  "welcome_back": "Willkommen zurück bei Kalaha.",
+  "bye": "Das Spiel ist gespeichert. Sag spiele Kalaha, um weiterzumachen.",
+  "rules": "{stones} Steine in jeder Mulde. Deine Mulden sind 1 bis 6, meine 7 bis 12, und die Steine gehen in derselben Richtung ums Brett. Spielst du auf einem echten Brett? Dann verteile meine Steine, wie ich es sage.",
+  "your_turn": "Du bist dran: welche Mulde nimmst du?",
+  "hole": "Mulde {n}",
+  "your_store": "deine Kalaha",
+  "my_store": "meine Kalaha",
+  "you_take": "Du nimmst Mulde {hole}, {n} Steine. Der letzte landet in {last}.",
+  "i_take": "Ich nehme Mulde {hole}, {n} Steine. Der letzte landet in {last}.",
+  "you_capture": "Du fängst meine {n} Steine in Mulde {hole} - {total} in deine Kalaha!",
+  "i_capture": "Ich fange deine {n} Steine in Mulde {hole} - {total} in meine Kalaha!",
+  "you_again": "In deiner eigenen Kalaha - du bist noch einmal dran!",
+  "i_again": "In meiner eigenen Kalaha - ich bin noch einmal dran.",
+  "score": "Du hast {you} in deiner Kalaha, ich habe {me}.",
+  "end_won": "Eine Seite ist leer - das Spiel ist vorbei. Du hast {you}, ich habe {me}. Du hast gewonnen! Gut gespielt!",
+  "end_lost": "Eine Seite ist leer - das Spiel ist vorbei. Du hast {you}, ich habe {me}. Diesmal habe ich gewonnen - sag neues Spiel für noch eins.",
+  "end_draw": "Eine Seite ist leer - das Spiel ist vorbei. {you} für jeden - unentschieden!",
+  "say_hole": "Sag eine deiner Mulden, 1 bis 6.",
+  "not_yours": "Mulde {hole} gehört mir - deine sind 1 bis 6.",
+  "empty": "Mulde {hole} ist leer. Nimm eine andere.",
+  "count": "In Mulde {hole} sind {n} Steine.",
+  "help": "Sag die Mulde, die du nimmst, 1 bis 6. Frag, wie viele Steine in einer Mulde sind, wie es steht, oder was mein Zug war."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Du bist dran",
+  "won": "Du hast gewonnen!",
+  "lost": "Emkay hat gewonnen",
+  "draw": "Unentschieden"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha gegen Emkay per Stimme: sag, welche Mulde du nimmst, und Emkay zeigt auf dem Bildschirm, wohin jeder Stein kommt, und spielt die andere Seite. Spiel auf dem Bildschirm oder auf deinem eigenen Brett - verteile Emkays Steine, wie es sagt. Sag \"spiele Kalaha\".",
+  "examples": [
+   "spiele Kalaha",
+   "ich nehme 3",
+   "Mulde 5",
+   "wie viele Steine sind in 9",
+   "was war dein Zug",
+   "Spielstand",
+   "spiele ein leichtes Kalaha",
+   "zeig die Regeln"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "Das Spiel",
+  "none": "Kein gespeichertes Spiel – sag spiele, um eins zu starten.",
+  "playing": "Das Spiel läuft gerade.",
+  "play": "Auf dem Gerät spielen",
+  "started": "Es startet auf dem Gerät.",
+  "reset": "Neu anfangen",
+  "was_reset": "Das gespeicherte Spiel ist weg.",
+  "confirm_reset": "Das gespeicherte Spiel wegwerfen?",
+  "stop": "Spiel beenden",
+  "settings": "Einstellungen",
+  "pictures": "Bilder zeigen",
+  "layout": "Bildschirmausrichtung",
+  "layout_auto": "Wie der Bildschirm steht",
+  "layout_portrait": "Hochformat",
+  "layout_landscape": "Querformat",
+  "score": "Kalaha (du – Emkay)",
+  "level": "Stufe"
+ }
+}

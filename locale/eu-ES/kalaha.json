@@ -1,0 +1,160 @@
+{
+ "lang": "eu",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "kalaha jokoa"
+ ],
+ "levels": {
+  "easy": [
+   "erraza",
+   "erraz",
+   "umeentzat"
+  ],
+  "hard": [
+   "zaila",
+   "zail"
+  ]
+ },
+ "stones": {
+  "3": [
+   "hiru harri",
+   "3 harri"
+  ],
+  "4": [
+   "lau harri",
+   "4 harri"
+  ],
+  "5": [
+   "bost harri",
+   "5 harri"
+  ],
+  "6": [
+   "sei harri",
+   "6 harri"
+  ]
+ },
+ "emkay_first": [
+  "zu hasi",
+  "zuk hasten duzu",
+  "emkay hasten da"
+ ],
+ "help": [
+  "laguntza",
+  "nola jokatzen da",
+  "zer egin behar dut"
+ ],
+ "score_q": [
+  "markagailua",
+  "nola goaz",
+  "nor ari da irabazten",
+  "puntuak"
+ ],
+ "repeat": [
+  "errepikatu",
+  "esan berriro",
+  "zer egin duzu",
+  "zein izan da zure mugimendua",
+  "zure mugimendua"
+ ],
+ "count_q": [
+  "zenbat daude",
+  "zenbat harri daude",
+  "zenbat"
+ ],
+ "quit": [
+  "utzi jokatzeari",
+  "irten jokotik",
+  "gelditu nahi dut",
+  "pausatu jokoa",
+  "gelditu jokoa"
+ ],
+ "restart": [
+  "hasi berriro",
+  "hasieratik",
+  "joko berria"
+ ],
+ "rules_q": [
+  "erakutsi arauak",
+  "zeintzuk dira arauak",
+  "arauak"
+ ],
+ "rules_heading": "Arauak",
+ "rules_page": [
+  "Sei zuloko bi ilara eta kalaha bat mutur bakoitzean. Zure zuloak 1etik 6ra dira, ezkerretik eskuinera zure aldean; Emkayrenak 7tik 12ra, beste aldean.",
+  "Hartu zure zulo bateko harri guztiak eta erein banan-banan hurrengo zuloetan taularen inguruan - zure kalahan ere bai, baina inoiz ez Emkayrenean.",
+  "Azken harria zure kalahan erortzen bada, berriro jokatzen duzu.",
+  "Azken harria zure aldeko zulo huts batean erortzen bada eta aurrez aurreko zuloan harriak badaude, horiek eta azken harria zure kalahara doaz.",
+  "Alde bat hutsik geratzen denean, jokoa amaitzen da: geratzen diren harriak beren aldean dituenarentzat dira. Harri gehien dituenak irabazten du.",
+  "Benetako taula batean: erein Emkayren harriak berak esan bezala - pantailak harri bakoitza nora doan erakusten du."
+ ],
+ "say": {
+  "intro": "Ongi etorri Kalahara!",
+  "welcome_back": "Ongi etorri berriro Kalahara.",
+  "bye": "Jokoa gordeta dago. Esan jokatu Kalaha jarraitzeko.",
+  "rules": "{stones} harri zulo bakoitzean. Zure zuloak 1etik 6ra dira, nireak 7tik 12ra, eta harriak norabide berean doaz taularen inguruan. Benetako taula batean ari zara? Orduan erein nire harriak nik esan bezala.",
+  "your_turn": "Zure txanda: zein zulo hartzen duzu?",
+  "hole": "{n}. zuloa",
+  "your_store": "zure kalaha",
+  "my_store": "nire kalaha",
+  "you_take": "{hole}. zuloa hartzen duzu, {n} harri. Azkena hemen erortzen da: {last}.",
+  "i_take": "{hole}. zuloa hartzen dut, {n} harri. Azkena hemen erortzen da: {last}.",
+  "you_capture": "Nire {n} harriak harrapatzen dituzu {hole}. zuloan - {total} zure kalahara!",
+  "i_capture": "Zure {n} harriak harrapatzen ditut {hole}. zuloan - {total} nire kalahara!",
+  "you_again": "Zure kalahan - berriro jokatzen duzu!",
+  "i_again": "Nire kalahan - berriro jokatzen dut.",
+  "score": "Zuk {you} dituzu zure kalahan, nik {me}.",
+  "end_won": "Alde bat hutsik dago - jokoa amaitu da. Zuk {you}, nik {me}. Irabazi duzu! Ondo jokatua!",
+  "end_lost": "Alde bat hutsik dago - jokoa amaitu da. Zuk {you}, nik {me}. Oraingoan nik irabazi dut - esan joko berria beste baterako.",
+  "end_draw": "Alde bat hutsik dago - jokoa amaitu da. {you} bakoitzak - berdinketa!",
+  "say_hole": "Esan zure zuloetako bat, 1etik 6ra.",
+  "not_yours": "{hole}. zuloa nirea da - zureak 1etik 6ra dira.",
+  "empty": "{hole}. zuloa hutsik dago. Hartu beste bat.",
+  "count": "{n} harri daude {hole}. zuloan.",
+  "help": "Esan hartzen duzun zuloa, 1etik 6ra. Galdetu zenbat harri dauden zulo batean, nola goazen, edo zein izan den nire mugimendua."
+ },
+ "panel": {
+  "you": "Zu",
+  "emkay": "Emkay",
+  "your_turn": "Zure txanda",
+  "won": "Irabazi duzu!",
+  "lost": "Emkayk irabazi du",
+  "draw": "Berdinketa"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha Emkayren aurka ahotsez: esan zein zulo hartzen duzun, eta Emkayk pantailan erakusten du harri bakoitza nora doan, eta beste aldea jokatzen du. Jokatu pantailan edo zure taulan - erein Emkayren harriak berak esan bezala. Esan \"jokatu Kalaha\".",
+  "examples": [
+   "jokatu Kalaha",
+   "3 hartzen dut",
+   "5. zuloa",
+   "zenbat harri daude 9an",
+   "zein izan da zure mugimendua",
+   "markagailua",
+   "jokatu Kalaha erraza",
+   "erakutsi arauak"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "Jokoa",
+  "none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+  "playing": "Jokoa martxan dago.",
+  "play": "Jokatu gailuan",
+  "started": "Gailuan hasten da.",
+  "reset": "Hasi berriro",
+  "was_reset": "Gordetako jokoa ezabatu da.",
+  "confirm_reset": "Gordetako jokoa ezabatu?",
+  "stop": "Gelditu jokoa",
+  "settings": "Ezarpenak",
+  "pictures": "Erakutsi irudiak",
+  "layout": "Pantailaren norabidea",
+  "layout_auto": "Pantaila dagoen bezala",
+  "layout_portrait": "Bertikala",
+  "layout_landscape": "Horizontala",
+  "score": "Kalaha (zu – Emkay)",
+  "level": "Maila"
+ }
+}

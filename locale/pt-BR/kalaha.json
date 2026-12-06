@@ -1,0 +1,161 @@
+{
+ "lang": "pt",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "o jogo do kalaha"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para crianças"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "stones": {
+  "3": [
+   "três sementes",
+   "3 sementes"
+  ],
+  "4": [
+   "quatro sementes",
+   "4 sementes"
+  ],
+  "5": [
+   "cinco sementes",
+   "5 sementes"
+  ],
+  "6": [
+   "seis sementes",
+   "6 sementes"
+  ]
+ },
+ "emkay_first": [
+  "você começa",
+  "comece você",
+  "emkay começa"
+ ],
+ "help": [
+  "ajuda",
+  "como se joga",
+  "o que eu faço"
+ ],
+ "score_q": [
+  "placar",
+  "como estamos",
+  "quem está ganhando",
+  "pontos"
+ ],
+ "repeat": [
+  "repita",
+  "diga de novo",
+  "o que você fez",
+  "qual foi sua jogada",
+  "sua jogada"
+ ],
+ "count_q": [
+  "quantas tem em",
+  "quantas sementes tem em",
+  "quantas em"
+ ],
+ "quit": [
+  "parar de jogar",
+  "sair do jogo",
+  "quero parar",
+  "pausar o jogo",
+  "pare o jogo"
+ ],
+ "restart": [
+  "começar de novo",
+  "do começo",
+  "novo jogo"
+ ],
+ "rules_q": [
+  "mostre as regras",
+  "quais são as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Duas fileiras de seis covas e um kalaha em cada ponta. Suas covas são de 1 a 6, da esquerda para a direita do seu lado; as da Emkay de 7 a 12, do outro lado.",
+  "Pegue todas as sementes de uma das suas covas e semeie uma a uma nas covas seguintes ao redor do tabuleiro - também no seu kalaha, nunca no da Emkay.",
+  "Se a última semente cair no seu kalaha, você joga de novo.",
+  "Se a última semente cair numa cova vazia do seu lado e houver sementes na cova em frente, elas e a última semente vão para o seu kalaha.",
+  "Quando um lado fica vazio, o jogo acaba: as sementes que sobram ficam com quem as tem do seu lado. Ganha quem tiver mais sementes.",
+  "Num tabuleiro de verdade: semeie as sementes da Emkay como ela disser - a tela mostra para onde vai cada semente."
+ ],
+ "say": {
+  "intro": "Bem-vindo ao Kalaha!",
+  "welcome_back": "Bem-vindo de volta ao Kalaha.",
+  "bye": "O jogo está salvo. Diga jogar Kalaha para continuar.",
+  "rules": "{stones} sementes em cada cova. Suas covas são de 1 a 6, as minhas de 7 a 12, e as sementes giram no mesmo sentido. Está jogando num tabuleiro de verdade? Então semeie minhas sementes como eu disser.",
+  "your_turn": "Sua vez: qual cova você pega?",
+  "hole": "a cova {n}",
+  "your_store": "o seu kalaha",
+  "my_store": "o meu kalaha",
+  "you_take": "Você pega a cova {hole}, {n} sementes. A última cai em {last}.",
+  "i_take": "Pego a cova {hole}, {n} sementes. A última cai em {last}.",
+  "you_capture": "Você captura minhas {n} sementes da cova {hole} - {total} no seu kalaha!",
+  "i_capture": "Capturo suas {n} sementes da cova {hole} - {total} no meu kalaha!",
+  "you_again": "No seu kalaha - você joga de novo!",
+  "i_again": "No meu kalaha - jogo de novo.",
+  "score": "Você tem {you} no seu kalaha, eu tenho {me}.",
+  "end_won": "Um lado está vazio - o jogo acabou. Você tem {you}, eu tenho {me}. Você ganhou! Muito bem jogado!",
+  "end_lost": "Um lado está vazio - o jogo acabou. Você tem {you}, eu tenho {me}. Desta vez eu ganhei - diga novo jogo para outro.",
+  "end_draw": "Um lado está vazio - o jogo acabou. {you} cada - empate!",
+  "say_hole": "Diga uma das suas covas, de 1 a 6.",
+  "not_yours": "A cova {hole} é minha - as suas são de 1 a 6.",
+  "empty": "A cova {hole} está vazia. Pegue outra.",
+  "count": "Tem {n} sementes na cova {hole}.",
+  "help": "Diga a cova que você pega, de 1 a 6. Pergunte quantas sementes tem numa cova, o placar, ou qual foi minha jogada."
+ },
+ "panel": {
+  "you": "Você",
+  "emkay": "Emkay",
+  "your_turn": "Sua vez",
+  "won": "Você ganhou!",
+  "lost": "Emkay ganhou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha contra a Emkay com a voz: diga qual cova você pega, e a Emkay mostra na tela para onde vai cada semente, e joga o outro lado. Jogue na tela ou no seu próprio tabuleiro - semeie as sementes da Emkay como ela disser. Diga \"jogar Kalaha\".",
+  "examples": [
+   "jogar Kalaha",
+   "pego a 3",
+   "cova 5",
+   "quantas sementes tem na 9",
+   "qual foi sua jogada",
+   "placar",
+   "jogar um Kalaha fácil",
+   "mostre as regras"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "O jogo",
+  "none": "Nenhum jogo salvo – diga jogar para começar um.",
+  "playing": "O jogo está em andamento.",
+  "play": "Jogar no aparelho",
+  "started": "Começa no aparelho.",
+  "reset": "Começar de novo",
+  "was_reset": "O jogo salvo foi apagado.",
+  "confirm_reset": "Apagar o jogo salvo?",
+  "stop": "Parar o jogo",
+  "settings": "Configurações",
+  "pictures": "Mostrar imagens",
+  "layout": "Orientação da tela",
+  "layout_auto": "Como a tela está",
+  "layout_portrait": "Retrato",
+  "layout_landscape": "Paisagem",
+  "score": "Kalaha (você – Emkay)",
+  "level": "Nível"
+ }
+}

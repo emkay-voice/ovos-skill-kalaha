@@ -1,0 +1,22 @@
+{
+ "kalaha.title": "Kalaha",
+ "kalaha.game": "Spillet",
+ "kalaha.none": "Intet gemt spil – sig spil for at starte et.",
+ "kalaha.playing": "Spillet er i gang nu.",
+ "kalaha.play": "Spil på enheden",
+ "kalaha.started": "Det starter på enheden.",
+ "kalaha.reset": "Start forfra",
+ "kalaha.was_reset": "Det gemte spil er væk.",
+ "kalaha.confirm_reset": "Smid det gemte spil væk?",
+ "kalaha.stop": "Stop spillet",
+ "kalaha.settings": "Indstillinger",
+ "kalaha.pictures": "Vis billeder",
+ "kalaha.layout": "Skærmens retning",
+ "kalaha.layout_auto": "Som skærmen står",
+ "kalaha.layout_portrait": "Stående",
+ "kalaha.layout_landscape": "Liggende",
+ "kalaha.score": "Kalaha (dig – Emkay)",
+ "kalaha.level": "Niveau",
+ "kalaha.intro": "Kalaha mod Emkay med stemmen: sig hvilket hul du tager, så viser Emkay på skærmen, hvor hver sten lander, og spiller den anden side. Spil på skærmen eller på dit eget bræt - læg Emkays sten, som den siger. Let, normal og svær. Sig \"spil Kalaha\".",
+ "kalaha.rules": "Regler • To rækker med seks huller og en kalaha i hver ende. Dine huller er 1 til 6, fra venstre mod højre på din side; Emkays er 7 til 12 langs den anden side. • Tag alle sten fra et af dine huller, og læg dem én ad gangen i de næste huller rundt om brættet - også i din egen kalaha, men aldrig i Emkays. • Lander den sidste sten i din egen kalaha, får du en tur til. • Lander den sidste sten i et tomt hul på din side, og der er sten i hullet overfor, kommer de og den sidste sten i din kalaha. • Når den ene side er tom, er spillet slut: de resterende sten går til den, hvis side de ligger på. Flest sten vinder. • På et rigtigt bræt: læg Emkays sten, som den siger - skærmen viser, hvor hver sten skal hen."
+}

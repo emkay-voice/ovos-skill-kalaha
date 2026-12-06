@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha mot Emkay med stemmen: si hvilken grop du tar, så viser Emkay på skjermen hvor hver stein lander, og spiller den andre siden. Spill på skjermen eller på ditt eget brett - legg Emkays steiner slik den sier. Si \"spill Kalaha\".",
+  "examples": [
+    "spill Kalaha",
+    "jeg tar 3",
+    "grop 5",
+    "hvor mange steiner er det i 9",
+    "hva var trekket ditt",
+    "stillingen",
+    "spill en lett Kalaha",
+    "vis reglene"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

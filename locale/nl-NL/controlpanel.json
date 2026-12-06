@@ -1,0 +1,22 @@
+{
+ "kalaha.title": "Kalaha",
+ "kalaha.game": "Het spel",
+ "kalaha.none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+ "kalaha.playing": "Het spel is nu bezig.",
+ "kalaha.play": "Speel op het apparaat",
+ "kalaha.started": "Het begint op het apparaat.",
+ "kalaha.reset": "Opnieuw beginnen",
+ "kalaha.was_reset": "Het bewaarde spel is weg.",
+ "kalaha.confirm_reset": "Het bewaarde spel weggooien?",
+ "kalaha.stop": "Stop het spel",
+ "kalaha.settings": "Instellingen",
+ "kalaha.pictures": "Afbeeldingen tonen",
+ "kalaha.layout": "Schermstand",
+ "kalaha.layout_auto": "Zoals het scherm staat",
+ "kalaha.layout_portrait": "Staand",
+ "kalaha.layout_landscape": "Liggend",
+ "kalaha.score": "Kalaha (jij – Emkay)",
+ "kalaha.level": "Niveau",
+ "kalaha.intro": "Kalaha tegen Emkay met je stem: zeg welk kuiltje je neemt, en Emkay laat op het scherm zien waar elke steen heen gaat, en speelt de andere kant. Speel op het scherm of op je eigen bord - leg de stenen van Emkay zoals hij zegt. Zeg \"speel Kalaha\".",
+ "kalaha.rules": "Regels • Twee rijen van zes kuiltjes en aan elk eind een kalaha. Jouw kuiltjes zijn 1 tot 6, van links naar rechts aan jouw kant; die van Emkay 7 tot 12 aan de overkant. • Pak alle stenen uit een van je kuiltjes en leg ze één voor één in de volgende kuiltjes rond het bord - ook in je eigen kalaha, maar nooit in die van Emkay. • Komt de laatste steen in je eigen kalaha, dan mag je nog een keer. • Komt de laatste steen in een leeg kuiltje aan jouw kant en liggen er stenen in het kuiltje ertegenover, dan gaan die en de laatste steen in je kalaha. • Is één kant leeg, dan is het spel uit: de overige stenen zijn voor wie ze aan zijn kant heeft. De meeste stenen winnen. • Op een echt bord: leg de stenen van Emkay zoals hij zegt - het scherm laat zien waar elke steen heen gaat."
+}

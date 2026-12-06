@@ -1,0 +1,100 @@
+{
+ "controlpanel": 1,
+ "id": "kalaha",
+ "title": "kalaha.title",
+ "group": "everyday",
+ "order": 76,
+ "icon": "controlpanel.svg",
+ "bus": "ovos.kalaha.",
+ "blocks": [
+  {
+   "type": "text",
+   "text": "kalaha.intro"
+  },
+  {
+   "type": "text",
+   "text": "kalaha.rules"
+  },
+  {
+   "type": "status",
+   "heading": "kalaha.game",
+   "query": "ovos.kalaha.status",
+   "refresh": 10,
+   "rows": [
+    {
+     "text": "kalaha.none",
+     "when": "!saved"
+    },
+    {
+     "text": "kalaha.playing",
+     "when": "playing"
+    },
+    {
+     "label": "kalaha.score",
+     "value": "{score}",
+     "when": "saved"
+    },
+    {
+     "label": "kalaha.level",
+     "value": "{level}",
+     "when": "saved"
+    }
+   ],
+   "actions": [
+    {
+     "label": "kalaha.play",
+     "send": "ovos.kalaha.start",
+     "done": "kalaha.started",
+     "when": "!playing"
+    },
+    {
+     "label": "kalaha.reset",
+     "send": "ovos.kalaha.reset",
+     "done": "kalaha.was_reset",
+     "when": "saved",
+     "confirm": "kalaha.confirm_reset"
+    },
+    {
+     "label": "kalaha.stop",
+     "send": "ovos.kalaha.stop",
+     "when": "playing"
+    }
+   ]
+  },
+  {
+   "type": "form",
+   "heading": "kalaha.settings",
+   "save": {
+    "settings": true
+   },
+   "fields": [
+    {
+     "name": "pictures",
+     "label": "kalaha.pictures",
+     "type": "checkbox",
+     "default": true
+    },
+    {
+     "name": "layout",
+     "label": "kalaha.layout",
+     "type": "select",
+     "default": "auto",
+     "options": [
+      {
+       "value": "auto",
+       "label": "kalaha.layout_auto"
+      },
+      {
+       "value": "portrait",
+       "label": "kalaha.layout_portrait"
+      },
+      {
+       "value": "landscape",
+       "label": "kalaha.layout_landscape"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

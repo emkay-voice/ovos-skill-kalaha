@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha Emkayren aurka ahotsez: esan zein zulo hartzen duzun, eta Emkayk pantailan erakusten du harri bakoitza nora doan, eta beste aldea jokatzen du. Jokatu pantailan edo zure taulan - erein Emkayren harriak berak esan bezala. Esan \"jokatu Kalaha\".",
+  "examples": [
+    "jokatu Kalaha",
+    "3 hartzen dut",
+    "5. zuloa",
+    "zenbat harri daude 9an",
+    "zein izan da zure mugimendua",
+    "markagailua",
+    "jokatu Kalaha erraza",
+    "erakutsi arauak"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

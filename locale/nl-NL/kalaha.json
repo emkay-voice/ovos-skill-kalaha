@@ -1,0 +1,161 @@
+{
+ "lang": "nl",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "het kalahaspel"
+ ],
+ "levels": {
+  "easy": [
+   "makkelijk",
+   "makkelijke",
+   "voor kinderen"
+  ],
+  "hard": [
+   "moeilijk",
+   "moeilijke"
+  ]
+ },
+ "stones": {
+  "3": [
+   "drie stenen",
+   "3 stenen"
+  ],
+  "4": [
+   "vier stenen",
+   "4 stenen"
+  ],
+  "5": [
+   "vijf stenen",
+   "5 stenen"
+  ],
+  "6": [
+   "zes stenen",
+   "6 stenen"
+  ]
+ },
+ "emkay_first": [
+  "jij begint",
+  "jij mag beginnen",
+  "emkay begint"
+ ],
+ "help": [
+  "help",
+  "hoe speel je",
+  "wat moet ik doen"
+ ],
+ "score_q": [
+  "stand",
+  "hoe staat het",
+  "wie staat voor",
+  "punten"
+ ],
+ "repeat": [
+  "herhaal",
+  "zeg dat nog eens",
+  "wat deed je",
+  "wat was je zet",
+  "jouw zet"
+ ],
+ "count_q": [
+  "hoeveel zitten er in",
+  "hoeveel stenen zitten er in",
+  "hoeveel in"
+ ],
+ "quit": [
+  "stop met spelen",
+  "stop het spel",
+  "ik wil stoppen",
+  "pauzeer het spel",
+  "spel stoppen"
+ ],
+ "restart": [
+  "opnieuw beginnen",
+  "van voren af aan",
+  "nieuw spel"
+ ],
+ "rules_q": [
+  "laat de regels zien",
+  "wat zijn de regels",
+  "de regels",
+  "regels"
+ ],
+ "rules_heading": "Regels",
+ "rules_page": [
+  "Twee rijen van zes kuiltjes en aan elk eind een kalaha. Jouw kuiltjes zijn 1 tot 6, van links naar rechts aan jouw kant; die van Emkay 7 tot 12 aan de overkant.",
+  "Pak alle stenen uit een van je kuiltjes en leg ze één voor één in de volgende kuiltjes rond het bord - ook in je eigen kalaha, maar nooit in die van Emkay.",
+  "Komt de laatste steen in je eigen kalaha, dan mag je nog een keer.",
+  "Komt de laatste steen in een leeg kuiltje aan jouw kant en liggen er stenen in het kuiltje ertegenover, dan gaan die en de laatste steen in je kalaha.",
+  "Is één kant leeg, dan is het spel uit: de overige stenen zijn voor wie ze aan zijn kant heeft. De meeste stenen winnen.",
+  "Op een echt bord: leg de stenen van Emkay zoals hij zegt - het scherm laat zien waar elke steen heen gaat."
+ ],
+ "say": {
+  "intro": "Welkom bij Kalaha!",
+  "welcome_back": "Welkom terug bij Kalaha.",
+  "bye": "Het spel is bewaard. Zeg speel Kalaha om verder te gaan.",
+  "rules": "{stones} stenen in elk kuiltje. Jouw kuiltjes zijn 1 tot 6, de mijne 7 tot 12, en de stenen gaan dezelfde kant op rond het bord. Speel je op een echt bord? Leg dan mijn stenen zoals ik zeg.",
+  "your_turn": "Jouw beurt: welk kuiltje neem je?",
+  "hole": "kuiltje {n}",
+  "your_store": "jouw kalaha",
+  "my_store": "mijn kalaha",
+  "you_take": "Je neemt kuiltje {hole}, {n} stenen. De laatste komt in {last}.",
+  "i_take": "Ik neem kuiltje {hole}, {n} stenen. De laatste komt in {last}.",
+  "you_capture": "Je vangt mijn {n} stenen in kuiltje {hole} - {total} in jouw kalaha!",
+  "i_capture": "Ik vang jouw {n} stenen in kuiltje {hole} - {total} in mijn kalaha!",
+  "you_again": "In je eigen kalaha - je mag nog een keer!",
+  "i_again": "In mijn eigen kalaha - ik mag nog een keer.",
+  "score": "Jij hebt {you} in je kalaha, ik heb er {me}.",
+  "end_won": "Eén kant is leeg - het spel is uit. Jij hebt {you}, ik heb {me}. Je hebt gewonnen! Goed gespeeld!",
+  "end_lost": "Eén kant is leeg - het spel is uit. Jij hebt {you}, ik heb {me}. Deze keer heb ik gewonnen - zeg nieuw spel voor nog een.",
+  "end_draw": "Eén kant is leeg - het spel is uit. {you} elk - gelijkspel!",
+  "say_hole": "Zeg een van je kuiltjes, 1 tot 6.",
+  "not_yours": "Kuiltje {hole} is van mij - de jouwe zijn 1 tot 6.",
+  "empty": "Kuiltje {hole} is leeg. Neem een ander.",
+  "count": "Er zitten {n} stenen in kuiltje {hole}.",
+  "help": "Zeg het kuiltje dat je neemt, 1 tot 6. Vraag hoeveel stenen er in een kuiltje zitten, hoe het staat, of wat mijn zet was."
+ },
+ "panel": {
+  "you": "Jij",
+  "emkay": "Emkay",
+  "your_turn": "Jouw beurt",
+  "won": "Jij wint!",
+  "lost": "Emkay wint",
+  "draw": "Gelijkspel"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha tegen Emkay met je stem: zeg welk kuiltje je neemt, en Emkay laat op het scherm zien waar elke steen heen gaat, en speelt de andere kant. Speel op het scherm of op je eigen bord - leg de stenen van Emkay zoals hij zegt. Zeg \"speel Kalaha\".",
+  "examples": [
+   "speel Kalaha",
+   "ik neem 3",
+   "kuiltje 5",
+   "hoeveel stenen zitten er in 9",
+   "wat was je zet",
+   "stand",
+   "speel een makkelijk Kalaha",
+   "laat de regels zien"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "Het spel",
+  "none": "Geen bewaard spel – zeg speel om er een te beginnen.",
+  "playing": "Het spel is nu bezig.",
+  "play": "Speel op het apparaat",
+  "started": "Het begint op het apparaat.",
+  "reset": "Opnieuw beginnen",
+  "was_reset": "Het bewaarde spel is weg.",
+  "confirm_reset": "Het bewaarde spel weggooien?",
+  "stop": "Stop het spel",
+  "settings": "Instellingen",
+  "pictures": "Afbeeldingen tonen",
+  "layout": "Schermstand",
+  "layout_auto": "Zoals het scherm staat",
+  "layout_portrait": "Staand",
+  "layout_landscape": "Liggend",
+  "score": "Kalaha (jij – Emkay)",
+  "level": "Niveau"
+ }
+}

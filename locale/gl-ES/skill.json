@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha contra Emkay coa voz: di que burato colles, e Emkay amosa na pantalla onde vai cada pedra, e xoga o outro lado. Xoga na pantalla ou no teu taboleiro - sementa as pedras de Emkay como diga. Di \"xoga ao Kalaha\".",
+  "examples": [
+    "xoga ao Kalaha",
+    "collo o 3",
+    "burato 5",
+    "cantas pedras hai no 9",
+    "cal foi a túa xogada",
+    "marcador",
+    "xoga a un Kalaha fácil",
+    "amosa as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

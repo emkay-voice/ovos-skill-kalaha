@@ -1,0 +1,22 @@
+{
+ "kalaha.title": "Kalaha",
+ "kalaha.game": "Jokoa",
+ "kalaha.none": "Ez dago gordetako jokorik – esan jokatu bat hasteko.",
+ "kalaha.playing": "Jokoa martxan dago.",
+ "kalaha.play": "Jokatu gailuan",
+ "kalaha.started": "Gailuan hasten da.",
+ "kalaha.reset": "Hasi berriro",
+ "kalaha.was_reset": "Gordetako jokoa ezabatu da.",
+ "kalaha.confirm_reset": "Gordetako jokoa ezabatu?",
+ "kalaha.stop": "Gelditu jokoa",
+ "kalaha.settings": "Ezarpenak",
+ "kalaha.pictures": "Erakutsi irudiak",
+ "kalaha.layout": "Pantailaren norabidea",
+ "kalaha.layout_auto": "Pantaila dagoen bezala",
+ "kalaha.layout_portrait": "Bertikala",
+ "kalaha.layout_landscape": "Horizontala",
+ "kalaha.score": "Kalaha (zu – Emkay)",
+ "kalaha.level": "Maila",
+ "kalaha.intro": "Kalaha Emkayren aurka ahotsez: esan zein zulo hartzen duzun, eta Emkayk pantailan erakusten du harri bakoitza nora doan, eta beste aldea jokatzen du. Jokatu pantailan edo zure taulan - erein Emkayren harriak berak esan bezala. Esan \"jokatu Kalaha\".",
+ "kalaha.rules": "Arauak • Sei zuloko bi ilara eta kalaha bat mutur bakoitzean. Zure zuloak 1etik 6ra dira, ezkerretik eskuinera zure aldean; Emkayrenak 7tik 12ra, beste aldean. • Hartu zure zulo bateko harri guztiak eta erein banan-banan hurrengo zuloetan taularen inguruan - zure kalahan ere bai, baina inoiz ez Emkayrenean. • Azken harria zure kalahan erortzen bada, berriro jokatzen duzu. • Azken harria zure aldeko zulo huts batean erortzen bada eta aurrez aurreko zuloan harriak badaude, horiek eta azken harria zure kalahara doaz. • Alde bat hutsik geratzen denean, jokoa amaitzen da: geratzen diren harriak beren aldean dituenarentzat dira. Harri gehien dituenak irabazten du. • Benetako taula batean: erein Emkayren harriak berak esan bezala - pantailak harri bakoitza nora doan erakusten du."
+}

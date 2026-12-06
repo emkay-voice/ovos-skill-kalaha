@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha contra Emkay con la voz: di qué hoyo coges, y Emkay muestra en la pantalla dónde va cada piedra, y juega el otro lado. Juega en la pantalla o en tu propio tablero - siembra las piedras de Emkay como diga. Di \"juega al Kalaha\".",
+  "examples": [
+    "juega al Kalaha",
+    "cojo el 3",
+    "hoyo 5",
+    "cuántas piedras hay en el 9",
+    "cuál fue tu jugada",
+    "marcador",
+    "juega a un Kalaha fácil",
+    "enseña las reglas"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

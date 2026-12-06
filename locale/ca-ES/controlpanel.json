@@ -1,0 +1,22 @@
+{
+ "kalaha.title": "Kalaha",
+ "kalaha.game": "La partida",
+ "kalaha.none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+ "kalaha.playing": "La partida està en curs.",
+ "kalaha.play": "Juga al dispositiu",
+ "kalaha.started": "Comença al dispositiu.",
+ "kalaha.reset": "Torna a començar",
+ "kalaha.was_reset": "La partida desada s'ha esborrat.",
+ "kalaha.confirm_reset": "Esborrar la partida desada?",
+ "kalaha.stop": "Para la partida",
+ "kalaha.settings": "Configuració",
+ "kalaha.pictures": "Mostra imatges",
+ "kalaha.layout": "Orientació de la pantalla",
+ "kalaha.layout_auto": "Segons la pantalla",
+ "kalaha.layout_portrait": "Vertical",
+ "kalaha.layout_landscape": "Horitzontal",
+ "kalaha.score": "Kalaha (tu – Emkay)",
+ "kalaha.level": "Nivell",
+ "kalaha.intro": "Kalaha contra l'Emkay amb la veu: digues quin forat agafes, i l'Emkay mostra a la pantalla on va cada pedra, i juga l'altre costat. Juga a la pantalla o al teu tauler - sembra les pedres de l'Emkay com digui. Digues \"juga al Kalaha\".",
+ "kalaha.rules": "Regles • Dues fileres de sis forats i un kalaha a cada extrem. Els teus forats són de l'1 al 6, d'esquerra a dreta al teu costat; els de l'Emkay del 7 al 12, a l'altre costat. • Agafa totes les pedres d'un dels teus forats i sembra-les una a una als forats següents al voltant del tauler - també al teu kalaha, mai al de l'Emkay. • Si l'última pedra cau al teu kalaha, tornes a jugar. • Si l'última pedra cau en un forat buit del teu costat i hi ha pedres al forat del davant, aquestes i l'última pedra van al teu kalaha. • Quan un costat queda buit, s'acaba la partida: les pedres que queden són per a qui les té al seu costat. Guanya qui en té més. • En un tauler de veritat: sembra les pedres de l'Emkay com digui - la pantalla mostra on va cada pedra."
+}

@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha against Emkay by voice: say which hole you take, and Emkay shows on the screen where every stone goes, and plays the other side. Play on the screen, or on your own board - sow Emkay's stones as it says. Easy, normal and hard. Say \"play Kalaha\".",
+  "examples": [
+    "play Kalaha",
+    "I take 3",
+    "hole 5",
+    "how many stones in 9",
+    "what was your move",
+    "score",
+    "play an easy Kalaha",
+    "play Kalaha, you start",
+    "show the rules"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

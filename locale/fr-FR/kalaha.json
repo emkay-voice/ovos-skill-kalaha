@@ -1,0 +1,160 @@
+{
+ "lang": "fr",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "le jeu du kalaha"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "pour les enfants"
+  ],
+  "hard": [
+   "difficile",
+   "dur"
+  ]
+ },
+ "stones": {
+  "3": [
+   "trois graines",
+   "3 graines"
+  ],
+  "4": [
+   "quatre graines",
+   "4 graines"
+  ],
+  "5": [
+   "cinq graines",
+   "5 graines"
+  ],
+  "6": [
+   "six graines",
+   "6 graines"
+  ]
+ },
+ "emkay_first": [
+  "tu commences",
+  "commence toi",
+  "emkay commence"
+ ],
+ "help": [
+  "aide",
+  "comment on joue",
+  "qu'est-ce que je dois faire"
+ ],
+ "score_q": [
+  "le score",
+  "où on en est",
+  "qui gagne",
+  "points"
+ ],
+ "repeat": [
+  "répète",
+  "redis-le",
+  "qu'est-ce que tu as fait",
+  "quel était ton coup",
+  "ton coup"
+ ],
+ "count_q": [
+  "combien il y en a dans",
+  "combien de graines dans",
+  "combien dans"
+ ],
+ "quit": [
+  "arrête de jouer",
+  "quitte le jeu",
+  "je veux arrêter",
+  "mets le jeu en pause",
+  "arrête le jeu"
+ ],
+ "restart": [
+  "recommence",
+  "depuis le début",
+  "nouvelle partie"
+ ],
+ "rules_q": [
+  "montre les règles",
+  "quelles sont les règles",
+  "les règles",
+  "règles"
+ ],
+ "rules_heading": "Règles",
+ "rules_page": [
+  "Deux rangées de six trous et un kalaha à chaque bout. Tes trous sont 1 à 6, de gauche à droite de ton côté ; ceux d'Emkay sont 7 à 12, de l'autre côté.",
+  "Prends toutes les graines d'un de tes trous et sème-les une à une dans les trous suivants autour du plateau - aussi dans ton propre kalaha, jamais dans celui d'Emkay.",
+  "Si la dernière graine tombe dans ton propre kalaha, tu rejoues.",
+  "Si la dernière graine tombe dans un trou vide de ton côté et qu'il y a des graines en face, celles-ci et la dernière graine vont dans ton kalaha.",
+  "Quand un côté est vide, la partie est finie : les graines restantes vont à celui du côté où elles sont. Le plus de graines gagne.",
+  "Sur un vrai plateau : sème les graines d'Emkay comme il le dit - l'écran montre où va chaque graine."
+ ],
+ "say": {
+  "intro": "Bienvenue au Kalaha !",
+  "welcome_back": "Bon retour au Kalaha.",
+  "bye": "La partie est sauvegardée. Dis joue au Kalaha pour continuer.",
+  "rules": "{stones} graines dans chaque trou. Tes trous sont 1 à 6, les miens 7 à 12, et les graines tournent dans le même sens. Tu joues sur un vrai plateau ? Alors sème mes graines comme je le dis.",
+  "your_turn": "À toi : quel trou prends-tu ?",
+  "hole": "le trou {n}",
+  "your_store": "ton kalaha",
+  "my_store": "mon kalaha",
+  "you_take": "Tu prends le trou {hole}, {n} graines. La dernière tombe dans {last}.",
+  "i_take": "Je prends le trou {hole}, {n} graines. La dernière tombe dans {last}.",
+  "you_capture": "Tu prends mes {n} graines du trou {hole} - {total} dans ton kalaha !",
+  "i_capture": "Je prends tes {n} graines du trou {hole} - {total} dans mon kalaha !",
+  "you_again": "Dans ton propre kalaha - tu rejoues !",
+  "i_again": "Dans mon propre kalaha - je rejoue.",
+  "score": "Tu as {you} dans ton kalaha, j'en ai {me}.",
+  "end_won": "Un côté est vide - la partie est finie. Tu as {you}, j'ai {me}. Tu as gagné ! Bien joué !",
+  "end_lost": "Un côté est vide - la partie est finie. Tu as {you}, j'ai {me}. J'ai gagné cette fois - dis nouvelle partie pour en refaire une.",
+  "end_draw": "Un côté est vide - la partie est finie. {you} chacun - match nul !",
+  "say_hole": "Dis un de tes trous, de 1 à 6.",
+  "not_yours": "Le trou {hole} est à moi - les tiens sont 1 à 6.",
+  "empty": "Le trou {hole} est vide. Prends-en un autre.",
+  "count": "Il y a {n} graines dans le trou {hole}.",
+  "help": "Dis le trou que tu prends, de 1 à 6. Demande combien de graines il y a dans un trou, le score, ou quel était mon coup."
+ },
+ "panel": {
+  "you": "Toi",
+  "emkay": "Emkay",
+  "your_turn": "À toi",
+  "won": "Tu as gagné !",
+  "lost": "Emkay a gagné",
+  "draw": "Match nul"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Le kalaha contre Emkay à la voix : dis quel trou tu prends, et Emkay montre à l'écran où va chaque graine, et joue l'autre côté. Joue à l'écran ou sur ton propre plateau - sème les graines d'Emkay comme il le dit. Dis \"joue au Kalaha\".",
+  "examples": [
+   "joue au Kalaha",
+   "je prends 3",
+   "trou 5",
+   "combien de graines dans 9",
+   "quel était ton coup",
+   "le score",
+   "joue à un Kalaha facile",
+   "montre les règles"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "La partie",
+  "none": "Aucune partie sauvegardée – dis joue pour en commencer une.",
+  "playing": "La partie est en cours.",
+  "play": "Jouer sur l'appareil",
+  "started": "Elle démarre sur l'appareil.",
+  "reset": "Recommencer",
+  "was_reset": "La partie sauvegardée est supprimée.",
+  "confirm_reset": "Supprimer la partie sauvegardée ?",
+  "stop": "Arrêter la partie",
+  "settings": "Réglages",
+  "pictures": "Afficher les images",
+  "layout": "Orientation de l'écran",
+  "layout_auto": "Comme l'écran est posé",
+  "layout_portrait": "Portrait",
+  "layout_landscape": "Paysage",
+  "score": "Kalaha (toi – Emkay)",
+  "level": "Niveau"
+ }
+}

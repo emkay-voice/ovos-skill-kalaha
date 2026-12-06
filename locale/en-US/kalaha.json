@@ -1,0 +1,165 @@
+{
+ "lang": "en",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "the kalaha game"
+ ],
+ "levels": {
+  "easy": [
+   "easy",
+   "an easy",
+   "for kids"
+  ],
+  "hard": [
+   "hard",
+   "difficult",
+   "a hard"
+  ]
+ },
+ "stones": {
+  "3": [
+   "three stones",
+   "3 stones"
+  ],
+  "4": [
+   "four stones",
+   "4 stones"
+  ],
+  "5": [
+   "five stones",
+   "5 stones"
+  ],
+  "6": [
+   "six stones",
+   "6 stones"
+  ]
+ },
+ "emkay_first": [
+  "you start",
+  "you begin",
+  "you go first",
+  "emkay starts"
+ ],
+ "help": [
+  "help",
+  "how do i play",
+  "what do i do"
+ ],
+ "score_q": [
+  "score",
+  "how many stones",
+  "how am i doing",
+  "who is winning",
+  "the score"
+ ],
+ "repeat": [
+  "repeat",
+  "say that again",
+  "what did you do",
+  "what was your move",
+  "your move"
+ ],
+ "count_q": [
+  "how many in",
+  "how many stones in",
+  "how many are in"
+ ],
+ "quit": [
+  "stop playing",
+  "quit the game",
+  "i want to stop",
+  "pause the game",
+  "stop the game"
+ ],
+ "restart": [
+  "start over",
+  "from the beginning",
+  "new game"
+ ],
+ "rules_q": [
+  "show the rules",
+  "what are the rules",
+  "the rules",
+  "rules"
+ ],
+ "rules_heading": "Rules",
+ "rules_page": [
+  "Two rows of six holes, and a kalaha at each end. Your holes are 1 to 6, left to right on your side; Emkay's are 7 to 12, along the far side.",
+  "Take all the stones of one of your holes and sow them one by one into the next holes, round the board - into your own kalaha, never into Emkay's.",
+  "The last stone in your own kalaha: you take another turn.",
+  "The last stone in an empty hole of yours, with stones in the hole opposite: all those and the last stone go into your kalaha.",
+  "When one side is empty, the game is over: the stones left go to the one whose side they are on. Most stones wins.",
+  "On a real board: sow Emkay's stones as it says - the screen shows where each one goes."
+ ],
+ "say": {
+  "intro": "Welcome to Kalaha!",
+  "welcome_back": "Welcome back to Kalaha.",
+  "bye": "The game is saved. Say play Kalaha to go on.",
+  "rules": "{stones} stones in every hole. Your holes are 1 to 6, Emkay's are 7 to 12, and the stones go round the board the same way. Playing on a real board? Then sow my stones as I say.",
+  "your_turn": "Your turn: which hole do you take?",
+  "hole": "hole {n}",
+  "your_store": "your kalaha",
+  "my_store": "my kalaha",
+  "you_take": "You take hole {hole}, {n} stones. The last one lands in {last}.",
+  "i_take": "I take hole {hole}, {n} stones. The last one lands in {last}.",
+  "you_capture": "You catch my {n} stones in hole {hole} - {total} into your kalaha!",
+  "i_capture": "I catch your {n} stones in hole {hole} - {total} into my kalaha!",
+  "you_again": "In your own kalaha - you go again!",
+  "i_again": "In my own kalaha - I go again.",
+  "score": "You have {you} in your kalaha, I have {me}.",
+  "end_won": "One side is empty - the game is over. You have {you}, I have {me}. You won! Well played!",
+  "end_lost": "One side is empty - the game is over. You have {you}, I have {me}. I won this time - say new game for another.",
+  "end_draw": "One side is empty - the game is over. {you} each - a draw!",
+  "say_hole": "Say one of your holes, 1 to 6.",
+  "not_yours": "Hole {hole} is mine - yours are 1 to 6.",
+  "empty": "Hole {hole} is empty. Take another.",
+  "count": "There are {n} stones in hole {hole}.",
+  "help": "Say the hole you take, 1 to 6. Ask how many stones are in a hole, what the score is, or what my move was."
+ },
+ "panel": {
+  "you": "You",
+  "emkay": "Emkay",
+  "your_turn": "Your turn",
+  "won": "You won!",
+  "lost": "Emkay won",
+  "draw": "Draw"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha against Emkay by voice: say which hole you take, and Emkay shows on the screen where every stone goes, and plays the other side. Play on the screen, or on your own board - sow Emkay's stones as it says. Easy, normal and hard. Say \"play Kalaha\".",
+  "examples": [
+   "play Kalaha",
+   "I take 3",
+   "hole 5",
+   "how many stones in 9",
+   "what was your move",
+   "score",
+   "play an easy Kalaha",
+   "play Kalaha, you start",
+   "show the rules"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "The game",
+  "none": "No saved game – say play to start one.",
+  "playing": "The game is on now.",
+  "play": "Play on the device",
+  "started": "It starts on the device.",
+  "reset": "Start over",
+  "was_reset": "The saved game is gone.",
+  "confirm_reset": "Throw the saved game away?",
+  "stop": "Stop the game",
+  "settings": "Settings",
+  "pictures": "Show pictures",
+  "layout": "Screen layout",
+  "layout_auto": "As the screen stands",
+  "layout_portrait": "Standing (portrait)",
+  "layout_landscape": "Lying (landscape)",
+  "score": "Kalaha (you – Emkay)",
+  "level": "Level"
+ }
+}

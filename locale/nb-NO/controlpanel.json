@@ -1,0 +1,22 @@
+{
+ "kalaha.title": "Kalaha",
+ "kalaha.game": "Spillet",
+ "kalaha.none": "Ingen lagret spill – si spill for å starte et.",
+ "kalaha.playing": "Spillet er i gang nå.",
+ "kalaha.play": "Spill på enheten",
+ "kalaha.started": "Det starter på enheten.",
+ "kalaha.reset": "Begynn på nytt",
+ "kalaha.was_reset": "Det lagrede spillet er borte.",
+ "kalaha.confirm_reset": "Kaste det lagrede spillet?",
+ "kalaha.stop": "Stopp spillet",
+ "kalaha.settings": "Innstillinger",
+ "kalaha.pictures": "Vis bilder",
+ "kalaha.layout": "Skjermretning",
+ "kalaha.layout_auto": "Slik skjermen står",
+ "kalaha.layout_portrait": "Stående",
+ "kalaha.layout_landscape": "Liggende",
+ "kalaha.score": "Kalaha (du – Emkay)",
+ "kalaha.level": "Nivå",
+ "kalaha.intro": "Kalaha mot Emkay med stemmen: si hvilken grop du tar, så viser Emkay på skjermen hvor hver stein lander, og spiller den andre siden. Spill på skjermen eller på ditt eget brett - legg Emkays steiner slik den sier. Si \"spill Kalaha\".",
+ "kalaha.rules": "Regler • To rader med seks groper og en kalaha i hver ende. Gropene dine er 1 til 6, fra venstre mot høyre på din side; Emkays er 7 til 12 på den andre siden. • Ta alle steinene fra en av gropene dine og legg dem én og én i de neste gropene rundt brettet - også i din egen kalaha, men aldri i Emkays. • Lander den siste steinen i din egen kalaha, får du en tur til. • Lander den siste steinen i en tom grop på din side, og det er steiner i gropen rett overfor, går de og den siste steinen i kalahaen din. • Når den ene siden er tom, er spillet slutt: steinene som er igjen, går til den som har dem på sin side. Flest steiner vinner. • På et ekte brett: legg Emkays steiner slik den sier - skjermen viser hvor hver stein skal."
+}

@@ -1,0 +1,22 @@
+{
+ "kalaha.title": "Kalaha",
+ "kalaha.game": "The game",
+ "kalaha.none": "No saved game – say play to start one.",
+ "kalaha.playing": "The game is on now.",
+ "kalaha.play": "Play on the device",
+ "kalaha.started": "It starts on the device.",
+ "kalaha.reset": "Start over",
+ "kalaha.was_reset": "The saved game is gone.",
+ "kalaha.confirm_reset": "Throw the saved game away?",
+ "kalaha.stop": "Stop the game",
+ "kalaha.settings": "Settings",
+ "kalaha.pictures": "Show pictures",
+ "kalaha.layout": "Screen layout",
+ "kalaha.layout_auto": "As the screen stands",
+ "kalaha.layout_portrait": "Standing (portrait)",
+ "kalaha.layout_landscape": "Lying (landscape)",
+ "kalaha.score": "Kalaha (you – Emkay)",
+ "kalaha.level": "Level",
+ "kalaha.intro": "Kalaha against Emkay by voice: say which hole you take, and Emkay shows on the screen where every stone goes, and plays the other side. Play on the screen, or on your own board - sow Emkay's stones as it says. Easy, normal and hard. Say \"play Kalaha\".",
+ "kalaha.rules": "Rules • Two rows of six holes, and a kalaha at each end. Your holes are 1 to 6, left to right on your side; Emkay's are 7 to 12, along the far side. • Take all the stones of one of your holes and sow them one by one into the next holes, round the board - into your own kalaha, never into Emkay's. • The last stone in your own kalaha: you take another turn. • The last stone in an empty hole of yours, with stones in the hole opposite: all those and the last stone go into your kalaha. • When one side is empty, the game is over: the stones left go to the one whose side they are on. Most stones wins. • On a real board: sow Emkay's stones as it says - the screen shows where each one goes."
+}

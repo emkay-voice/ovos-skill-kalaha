@@ -1,0 +1,161 @@
+{
+ "lang": "sv",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "kalahaspelet"
+ ],
+ "levels": {
+  "easy": [
+   "lätt",
+   "enkel",
+   "för barn"
+  ],
+  "hard": [
+   "svår",
+   "svårt"
+  ]
+ },
+ "stones": {
+  "3": [
+   "tre stenar",
+   "3 stenar"
+  ],
+  "4": [
+   "fyra stenar",
+   "4 stenar"
+  ],
+  "5": [
+   "fem stenar",
+   "5 stenar"
+  ],
+  "6": [
+   "sex stenar",
+   "6 stenar"
+  ]
+ },
+ "emkay_first": [
+  "du börjar",
+  "börja du",
+  "emkay börjar"
+ ],
+ "help": [
+  "hjälp",
+  "hur spelar man",
+  "vad ska jag göra"
+ ],
+ "score_q": [
+  "ställningen",
+  "hur går det",
+  "vem leder",
+  "poäng"
+ ],
+ "repeat": [
+  "upprepa",
+  "säg det igen",
+  "vad gjorde du",
+  "vad var ditt drag",
+  "ditt drag"
+ ],
+ "count_q": [
+  "hur många är det i",
+  "hur många stenar är det i",
+  "hur många i"
+ ],
+ "quit": [
+  "sluta spela",
+  "avsluta spelet",
+  "jag vill sluta",
+  "pausa spelet",
+  "stoppa spelet"
+ ],
+ "restart": [
+  "börja om",
+  "från början",
+  "nytt spel"
+ ],
+ "rules_q": [
+  "visa reglerna",
+  "vad är reglerna",
+  "reglerna",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "Två rader med sex gropar och en kalaha i varje ände. Dina gropar är 1 till 6, från vänster till höger på din sida; Emkays är 7 till 12 på andra sidan.",
+  "Ta alla stenar ur en av dina gropar och lägg dem en i taget i de följande groparna runt brädet - även i din egen kalaha, men aldrig i Emkays.",
+  "Hamnar den sista stenen i din egen kalaha får du en tur till.",
+  "Hamnar den sista stenen i en tom grop på din sida och det finns stenar i gropen mittemot, går de och den sista stenen till din kalaha.",
+  "När ena sidan är tom är spelet slut: de stenar som är kvar går till den vars sida de ligger på. Flest stenar vinner.",
+  "På ett riktigt bräde: lägg Emkays stenar som den säger - skärmen visar vart varje sten ska."
+ ],
+ "say": {
+  "intro": "Välkommen till Kalaha!",
+  "welcome_back": "Välkommen tillbaka till Kalaha.",
+  "bye": "Spelet är sparat. Säg spela Kalaha för att fortsätta.",
+  "rules": "{stones} stenar i varje grop. Dina gropar är 1 till 6, mina är 7 till 12, och stenarna går runt brädet åt samma håll. Spelar du på ett riktigt bräde? Lägg då mina stenar som jag säger.",
+  "your_turn": "Din tur: vilken grop tar du?",
+  "hole": "grop {n}",
+  "your_store": "din kalaha",
+  "my_store": "min kalaha",
+  "you_take": "Du tar grop {hole}, {n} stenar. Den sista hamnar i {last}.",
+  "i_take": "Jag tar grop {hole}, {n} stenar. Den sista hamnar i {last}.",
+  "you_capture": "Du fångar mina {n} stenar i grop {hole} - {total} i din kalaha!",
+  "i_capture": "Jag fångar dina {n} stenar i grop {hole} - {total} i min kalaha!",
+  "you_again": "I din egen kalaha - du får en tur till!",
+  "i_again": "I min egen kalaha - jag tar en tur till.",
+  "score": "Du har {you} i din kalaha, jag har {me}.",
+  "end_won": "Ena sidan är tom - spelet är slut. Du har {you}, jag har {me}. Du vann! Bra spelat!",
+  "end_lost": "Ena sidan är tom - spelet är slut. Du har {you}, jag har {me}. Den här gången vann jag - säg nytt spel för ett till.",
+  "end_draw": "Ena sidan är tom - spelet är slut. {you} var - oavgjort!",
+  "say_hole": "Säg en av dina gropar, 1 till 6.",
+  "not_yours": "Grop {hole} är min - dina är 1 till 6.",
+  "empty": "Grop {hole} är tom. Ta en annan.",
+  "count": "Det är {n} stenar i grop {hole}.",
+  "help": "Säg den grop du tar, 1 till 6. Fråga hur många stenar det är i en grop, hur ställningen är, eller vad mitt drag var."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vann!",
+  "lost": "Emkay vann",
+  "draw": "Oavgjort"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha mot Emkay med rösten: säg vilken grop du tar, så visar Emkay på skärmen vart varje sten hamnar, och spelar andra sidan. Spela på skärmen eller på ditt eget bräde - lägg Emkays stenar som den säger. Säg \"spela Kalaha\".",
+  "examples": [
+   "spela Kalaha",
+   "jag tar 3",
+   "grop 5",
+   "hur många stenar är det i 9",
+   "vad var ditt drag",
+   "ställningen",
+   "spela en lätt Kalaha",
+   "visa reglerna"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "Spelet",
+  "none": "Inget sparat spel – säg spela för att starta ett.",
+  "playing": "Spelet pågår nu.",
+  "play": "Spela på enheten",
+  "started": "Det startar på enheten.",
+  "reset": "Börja om",
+  "was_reset": "Det sparade spelet är borta.",
+  "confirm_reset": "Släng det sparade spelet?",
+  "stop": "Stoppa spelet",
+  "settings": "Inställningar",
+  "pictures": "Visa bilder",
+  "layout": "Skärmens riktning",
+  "layout_auto": "Som skärmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggande",
+  "score": "Kalaha (du – Emkay)",
+  "level": "Nivå"
+ }
+}

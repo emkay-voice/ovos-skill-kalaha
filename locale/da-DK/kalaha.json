@@ -1,0 +1,166 @@
+{
+ "lang": "da",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalahaspillet",
+  "kalaha spillet",
+  "mancala"
+ ],
+ "levels": {
+  "easy": [
+   "let",
+   "nem",
+   "en let",
+   "for børn"
+  ],
+  "hard": [
+   "svær",
+   "svært",
+   "en svær"
+  ]
+ },
+ "stones": {
+  "3": [
+   "tre sten",
+   "3 sten"
+  ],
+  "4": [
+   "fire sten",
+   "4 sten"
+  ],
+  "5": [
+   "fem sten",
+   "5 sten"
+  ],
+  "6": [
+   "seks sten",
+   "6 sten"
+  ]
+ },
+ "emkay_first": [
+  "du starter",
+  "du begynder",
+  "du først",
+  "emkay starter"
+ ],
+ "help": [
+  "hjælp",
+  "hvordan spiller man",
+  "hvad skal jeg gøre"
+ ],
+ "score_q": [
+  "stillingen",
+  "hvor mange sten",
+  "hvordan går det",
+  "hvem fører",
+  "point"
+ ],
+ "repeat": [
+  "gentag",
+  "sig det igen",
+  "hvad gjorde du",
+  "hvad var dit træk",
+  "dit træk"
+ ],
+ "count_q": [
+  "hvor mange er der i",
+  "hvor mange sten er der i",
+  "hvor mange i"
+ ],
+ "quit": [
+  "stop spillet",
+  "slut spillet",
+  "jeg vil stoppe",
+  "pause spillet",
+  "hold pause"
+ ],
+ "restart": [
+  "start forfra",
+  "forfra",
+  "nyt spil"
+ ],
+ "rules_q": [
+  "vis reglerne",
+  "hvad er reglerne",
+  "reglerne",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "To rækker med seks huller og en kalaha i hver ende. Dine huller er 1 til 6, fra venstre mod højre på din side; Emkays er 7 til 12 langs den anden side.",
+  "Tag alle sten fra et af dine huller, og læg dem én ad gangen i de næste huller rundt om brættet - også i din egen kalaha, men aldrig i Emkays.",
+  "Lander den sidste sten i din egen kalaha, får du en tur til.",
+  "Lander den sidste sten i et tomt hul på din side, og der er sten i hullet overfor, kommer de og den sidste sten i din kalaha.",
+  "Når den ene side er tom, er spillet slut: de resterende sten går til den, hvis side de ligger på. Flest sten vinder.",
+  "På et rigtigt bræt: læg Emkays sten, som den siger - skærmen viser, hvor hver sten skal hen."
+ ],
+ "say": {
+  "intro": "Velkommen til Kalaha!",
+  "welcome_back": "Velkommen tilbage til Kalaha.",
+  "bye": "Spillet er gemt. Sig spil Kalaha for at fortsætte.",
+  "rules": "{stones} sten i hvert hul. Dine huller er 1 til 6, mine er 7 til 12, og stenene går rundt om brættet samme vej. Spiller du på et rigtigt bræt? Så læg mine sten, som jeg siger.",
+  "your_turn": "Din tur: hvilket hul tager du?",
+  "hole": "hul {n}",
+  "your_store": "din kalaha",
+  "my_store": "min kalaha",
+  "you_take": "Du tager hul {hole}, {n} sten. Den sidste lander i {last}.",
+  "i_take": "Jeg tager hul {hole}, {n} sten. Den sidste lander i {last}.",
+  "you_capture": "Du fanger mine {n} sten i hul {hole} - {total} i din kalaha!",
+  "i_capture": "Jeg fanger dine {n} sten i hul {hole} - {total} i min kalaha!",
+  "you_again": "I din egen kalaha - du tager en tur til!",
+  "i_again": "I min egen kalaha - jeg tager en tur til.",
+  "score": "Du har {you} i din kalaha, jeg har {me}.",
+  "end_won": "Den ene side er tom - spillet er slut. Du har {you}, jeg har {me}. Du vandt! Godt spillet!",
+  "end_lost": "Den ene side er tom - spillet er slut. Du har {you}, jeg har {me}. Jeg vandt denne gang - sig nyt spil for et til.",
+  "end_draw": "Den ene side er tom - spillet er slut. {you} hver - uafgjort!",
+  "say_hole": "Sig et af dine huller, 1 til 6.",
+  "not_yours": "Hul {hole} er mit - dine er 1 til 6.",
+  "empty": "Hul {hole} er tomt. Tag et andet.",
+  "count": "Der er {n} sten i hul {hole}.",
+  "help": "Sig det hul, du tager, 1 til 6. Spørg hvor mange sten der er i et hul, hvordan stillingen er, eller hvad mit træk var."
+ },
+ "panel": {
+  "you": "Dig",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vandt!",
+  "lost": "Emkay vandt",
+  "draw": "Uafgjort"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha mod Emkay med stemmen: sig hvilket hul du tager, så viser Emkay på skærmen, hvor hver sten lander, og spiller den anden side. Spil på skærmen eller på dit eget bræt - læg Emkays sten, som den siger. Let, normal og svær. Sig \"spil Kalaha\".",
+  "examples": [
+   "spil Kalaha",
+   "jeg tager 3",
+   "hul 5",
+   "hvor mange sten er der i 9",
+   "hvad var dit træk",
+   "stillingen",
+   "spil en let Kalaha",
+   "spil Kalaha, du starter",
+   "vis reglerne"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "Spillet",
+  "none": "Intet gemt spil – sig spil for at starte et.",
+  "playing": "Spillet er i gang nu.",
+  "play": "Spil på enheden",
+  "started": "Det starter på enheden.",
+  "reset": "Start forfra",
+  "was_reset": "Det gemte spil er væk.",
+  "confirm_reset": "Smid det gemte spil væk?",
+  "stop": "Stop spillet",
+  "settings": "Indstillinger",
+  "pictures": "Vis billeder",
+  "layout": "Skærmens retning",
+  "layout_auto": "Som skærmen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "score": "Kalaha (dig – Emkay)",
+  "level": "Niveau"
+ }
+}

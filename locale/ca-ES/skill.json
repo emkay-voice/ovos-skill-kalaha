@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha contra l'Emkay amb la veu: digues quin forat agafes, i l'Emkay mostra a la pantalla on va cada pedra, i juga l'altre costat. Juga a la pantalla o al teu tauler - sembra les pedres de l'Emkay com digui. Digues \"juga al Kalaha\".",
+  "examples": [
+    "juga al Kalaha",
+    "agafo el 3",
+    "forat 5",
+    "quantes pedres hi ha al 9",
+    "quina ha estat la teva jugada",
+    "marcador",
+    "juga a un Kalaha fàcil",
+    "mostra les regles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

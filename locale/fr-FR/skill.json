@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Le kalaha contre Emkay à la voix : dis quel trou tu prends, et Emkay montre à l'écran où va chaque graine, et joue l'autre côté. Joue à l'écran ou sur ton propre plateau - sème les graines d'Emkay comme il le dit. Dis \"joue au Kalaha\".",
+  "examples": [
+    "joue au Kalaha",
+    "je prends 3",
+    "trou 5",
+    "combien de graines dans 9",
+    "quel était ton coup",
+    "le score",
+    "joue à un Kalaha facile",
+    "montre les règles"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

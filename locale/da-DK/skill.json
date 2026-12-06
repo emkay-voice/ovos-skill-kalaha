@@ -1,0 +1,28 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha mod Emkay med stemmen: sig hvilket hul du tager, så viser Emkay på skærmen, hvor hver sten lander, og spiller den anden side. Spil på skærmen eller på dit eget bræt - læg Emkays sten, som den siger. Let, normal og svær. Sig \"spil Kalaha\".",
+  "examples": [
+    "spil Kalaha",
+    "jeg tager 3",
+    "hul 5",
+    "hvor mange sten er der i 9",
+    "hvad var dit træk",
+    "stillingen",
+    "spil en let Kalaha",
+    "spil Kalaha, du starter",
+    "vis reglerne"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

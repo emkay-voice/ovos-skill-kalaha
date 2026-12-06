@@ -1,0 +1,161 @@
+{
+ "lang": "gl",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "o xogo do kalaha"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para nenos"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "stones": {
+  "3": [
+   "tres pedras",
+   "3 pedras"
+  ],
+  "4": [
+   "catro pedras",
+   "4 pedras"
+  ],
+  "5": [
+   "cinco pedras",
+   "5 pedras"
+  ],
+  "6": [
+   "seis pedras",
+   "6 pedras"
+  ]
+ },
+ "emkay_first": [
+  "comezas ti",
+  "ti comezas",
+  "emkay comeza"
+ ],
+ "help": [
+  "axuda",
+  "como se xoga",
+  "que teño que facer"
+ ],
+ "score_q": [
+  "marcador",
+  "como imos",
+  "quen gaña",
+  "puntos"
+ ],
+ "repeat": [
+  "repite",
+  "dio outra vez",
+  "que fixeches",
+  "cal foi a túa xogada",
+  "a túa xogada"
+ ],
+ "count_q": [
+  "cantas hai en",
+  "cantas pedras hai en",
+  "cantas en"
+ ],
+ "quit": [
+  "deixa de xogar",
+  "sae do xogo",
+  "quero parar",
+  "pausa o xogo",
+  "para o xogo"
+ ],
+ "restart": [
+  "comeza de novo",
+  "desde o principio",
+  "xogo novo"
+ ],
+ "rules_q": [
+  "amosa as regras",
+  "cales son as regras",
+  "as regras",
+  "regras"
+ ],
+ "rules_heading": "Regras",
+ "rules_page": [
+  "Dúas filas de seis buratos e un kalaha en cada extremo. Os teus buratos son do 1 ao 6, de esquerda a dereita no teu lado; os de Emkay do 7 ao 12, no outro lado.",
+  "Colle todas as pedras dun dos teus buratos e sementa unha a unha nos buratos seguintes arredor do taboleiro - tamén no teu kalaha, nunca no de Emkay.",
+  "Se a última pedra cae no teu kalaha, volves xogar.",
+  "Se a última pedra cae nun burato baleiro do teu lado e hai pedras no burato de enfronte, esas e a última pedra van ao teu kalaha.",
+  "Cando un lado queda baleiro, remata a partida: as pedras que quedan son para quen as ten no seu lado. Gaña quen teña máis pedras.",
+  "Nun taboleiro de verdade: sementa as pedras de Emkay como diga - a pantalla amosa onde vai cada pedra."
+ ],
+ "say": {
+  "intro": "Benvido ao Kalaha!",
+  "welcome_back": "Benvido de novo ao Kalaha.",
+  "bye": "A partida está gardada. Di xoga ao Kalaha para continuar.",
+  "rules": "{stones} pedras en cada burato. Os teus buratos son do 1 ao 6, os meus do 7 ao 12, e as pedras van arredor do taboleiro no mesmo sentido. Xogas nun taboleiro de verdade? Entón sementa as miñas pedras como eu diga.",
+  "your_turn": "A túa quenda: que burato colles?",
+  "hole": "o burato {n}",
+  "your_store": "o teu kalaha",
+  "my_store": "o meu kalaha",
+  "you_take": "Colles o burato {hole}, {n} pedras. A última cae en {last}.",
+  "i_take": "Collo o burato {hole}, {n} pedras. A última cae en {last}.",
+  "you_capture": "Capturas as miñas {n} pedras do burato {hole} - {total} ao teu kalaha!",
+  "i_capture": "Capturo as túas {n} pedras do burato {hole} - {total} ao meu kalaha!",
+  "you_again": "No teu kalaha - volves xogar!",
+  "i_again": "No meu kalaha - volvo xogar.",
+  "score": "Tes {you} no teu kalaha, eu teño {me}.",
+  "end_won": "Un lado está baleiro - rematou a partida. Ti tes {you}, eu {me}. Gañaches! Ben xogado!",
+  "end_lost": "Un lado está baleiro - rematou a partida. Ti tes {you}, eu {me}. Esta vez gañei eu - di xogo novo para outra.",
+  "end_draw": "Un lado está baleiro - rematou a partida. {you} cada un - empate!",
+  "say_hole": "Di un dos teus buratos, do 1 ao 6.",
+  "not_yours": "O burato {hole} é meu - os teus son do 1 ao 6.",
+  "empty": "O burato {hole} está baleiro. Colle outro.",
+  "count": "Hai {n} pedras no burato {hole}.",
+  "help": "Di o burato que colles, do 1 ao 6. Pregunta cantas pedras hai nun burato, como vai o marcador, ou cal foi a miña xogada."
+ },
+ "panel": {
+  "you": "Ti",
+  "emkay": "Emkay",
+  "your_turn": "A túa quenda",
+  "won": "Gañaches!",
+  "lost": "Emkay gañou",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha contra Emkay coa voz: di que burato colles, e Emkay amosa na pantalla onde vai cada pedra, e xoga o outro lado. Xoga na pantalla ou no teu taboleiro - sementa as pedras de Emkay como diga. Di \"xoga ao Kalaha\".",
+  "examples": [
+   "xoga ao Kalaha",
+   "collo o 3",
+   "burato 5",
+   "cantas pedras hai no 9",
+   "cal foi a túa xogada",
+   "marcador",
+   "xoga a un Kalaha fácil",
+   "amosa as regras"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "A partida",
+  "none": "Non hai partida gardada – di xoga para comezar unha.",
+  "playing": "A partida está en curso.",
+  "play": "Xogar no dispositivo",
+  "started": "Comeza no dispositivo.",
+  "reset": "Comezar de novo",
+  "was_reset": "A partida gardada borrouse.",
+  "confirm_reset": "Borrar a partida gardada?",
+  "stop": "Parar a partida",
+  "settings": "Axustes",
+  "pictures": "Amosar imaxes",
+  "layout": "Orientación da pantalla",
+  "layout_auto": "Segundo a pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "score": "Kalaha (ti – Emkay)",
+  "level": "Nivel"
+ }
+}

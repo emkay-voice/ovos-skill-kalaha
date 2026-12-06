@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha contra a Emkay com a voz: diga qual cova você pega, e a Emkay mostra na tela para onde vai cada semente, e joga o outro lado. Jogue na tela ou no seu próprio tabuleiro - semeie as sementes da Emkay como ela disser. Diga \"jogar Kalaha\".",
+  "examples": [
+    "jogar Kalaha",
+    "pego a 3",
+    "cova 5",
+    "quantas sementes tem na 9",
+    "qual foi sua jogada",
+    "placar",
+    "jogar um Kalaha fácil",
+    "mostre as regras"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

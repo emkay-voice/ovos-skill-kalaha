@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha tegen Emkay met je stem: zeg welk kuiltje je neemt, en Emkay laat op het scherm zien waar elke steen heen gaat, en speelt de andere kant. Speel op het scherm of op je eigen bord - leg de stenen van Emkay zoals hij zegt. Zeg \"speel Kalaha\".",
+  "examples": [
+    "speel Kalaha",
+    "ik neem 3",
+    "kuiltje 5",
+    "hoeveel stenen zitten er in 9",
+    "wat was je zet",
+    "stand",
+    "speel een makkelijk Kalaha",
+    "laat de regels zien"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

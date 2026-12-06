@@ -1,0 +1,161 @@
+{
+ "lang": "ca",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "el joc del kalaha"
+ ],
+ "levels": {
+  "easy": [
+   "fàcil",
+   "facil",
+   "per a nens"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "stones": {
+  "3": [
+   "tres pedres",
+   "3 pedres"
+  ],
+  "4": [
+   "quatre pedres",
+   "4 pedres"
+  ],
+  "5": [
+   "cinc pedres",
+   "5 pedres"
+  ],
+  "6": [
+   "sis pedres",
+   "6 pedres"
+  ]
+ },
+ "emkay_first": [
+  "comences tu",
+  "tu comences",
+  "l'emkay comença"
+ ],
+ "help": [
+  "ajuda",
+  "com es juga",
+  "què he de fer"
+ ],
+ "score_q": [
+  "marcador",
+  "com anem",
+  "qui guanya",
+  "punts"
+ ],
+ "repeat": [
+  "repeteix",
+  "torna-ho a dir",
+  "què has fet",
+  "quina ha estat la teva jugada",
+  "la teva jugada"
+ ],
+ "count_q": [
+  "quantes n'hi ha a",
+  "quantes pedres hi ha a",
+  "quantes a"
+ ],
+ "quit": [
+  "deixa de jugar",
+  "surt del joc",
+  "vull parar",
+  "posa el joc en pausa",
+  "para el joc"
+ ],
+ "restart": [
+  "torna a començar",
+  "des del principi",
+  "joc nou"
+ ],
+ "rules_q": [
+  "mostra les regles",
+  "quines són les regles",
+  "les regles",
+  "regles"
+ ],
+ "rules_heading": "Regles",
+ "rules_page": [
+  "Dues fileres de sis forats i un kalaha a cada extrem. Els teus forats són de l'1 al 6, d'esquerra a dreta al teu costat; els de l'Emkay del 7 al 12, a l'altre costat.",
+  "Agafa totes les pedres d'un dels teus forats i sembra-les una a una als forats següents al voltant del tauler - també al teu kalaha, mai al de l'Emkay.",
+  "Si l'última pedra cau al teu kalaha, tornes a jugar.",
+  "Si l'última pedra cau en un forat buit del teu costat i hi ha pedres al forat del davant, aquestes i l'última pedra van al teu kalaha.",
+  "Quan un costat queda buit, s'acaba la partida: les pedres que queden són per a qui les té al seu costat. Guanya qui en té més.",
+  "En un tauler de veritat: sembra les pedres de l'Emkay com digui - la pantalla mostra on va cada pedra."
+ ],
+ "say": {
+  "intro": "Benvingut al Kalaha!",
+  "welcome_back": "Benvingut de nou al Kalaha.",
+  "bye": "La partida està desada. Digues juga al Kalaha per continuar.",
+  "rules": "{stones} pedres a cada forat. Els teus forats són de l'1 al 6, els meus del 7 al 12, i les pedres giren pel tauler en el mateix sentit. Jugues en un tauler de veritat? Doncs sembra les meves pedres com jo digui.",
+  "your_turn": "Et toca: quin forat agafes?",
+  "hole": "el forat {n}",
+  "your_store": "el teu kalaha",
+  "my_store": "el meu kalaha",
+  "you_take": "Agafes el forat {hole}, {n} pedres. L'última cau a {last}.",
+  "i_take": "Agafo el forat {hole}, {n} pedres. L'última cau a {last}.",
+  "you_capture": "Captures les meves {n} pedres del forat {hole} - {total} al teu kalaha!",
+  "i_capture": "Capturo les teves {n} pedres del forat {hole} - {total} al meu kalaha!",
+  "you_again": "Al teu kalaha - tornes a jugar!",
+  "i_again": "Al meu kalaha - torno a jugar.",
+  "score": "Tu tens {you} al teu kalaha, jo en tinc {me}.",
+  "end_won": "Un costat és buit - s'ha acabat la partida. Tu tens {you}, jo {me}. Has guanyat! Ben jugat!",
+  "end_lost": "Un costat és buit - s'ha acabat la partida. Tu tens {you}, jo {me}. Aquesta vegada he guanyat jo - digues joc nou per una altra.",
+  "end_draw": "Un costat és buit - s'ha acabat la partida. {you} cadascú - empat!",
+  "say_hole": "Digues un dels teus forats, de l'1 al 6.",
+  "not_yours": "El forat {hole} és meu - els teus són de l'1 al 6.",
+  "empty": "El forat {hole} és buit. Agafa'n un altre.",
+  "count": "Hi ha {n} pedres al forat {hole}.",
+  "help": "Digues el forat que agafes, de l'1 al 6. Pregunta quantes pedres hi ha en un forat, com va el marcador, o quina ha estat la meva jugada."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Et toca",
+  "won": "Has guanyat!",
+  "lost": "L'Emkay ha guanyat",
+  "draw": "Empat"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha contra l'Emkay amb la veu: digues quin forat agafes, i l'Emkay mostra a la pantalla on va cada pedra, i juga l'altre costat. Juga a la pantalla o al teu tauler - sembra les pedres de l'Emkay com digui. Digues \"juga al Kalaha\".",
+  "examples": [
+   "juga al Kalaha",
+   "agafo el 3",
+   "forat 5",
+   "quantes pedres hi ha al 9",
+   "quina ha estat la teva jugada",
+   "marcador",
+   "juga a un Kalaha fàcil",
+   "mostra les regles"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "La partida",
+  "none": "No hi ha cap partida desada – digues juga per començar-ne una.",
+  "playing": "La partida està en curs.",
+  "play": "Juga al dispositiu",
+  "started": "Comença al dispositiu.",
+  "reset": "Torna a començar",
+  "was_reset": "La partida desada s'ha esborrat.",
+  "confirm_reset": "Esborrar la partida desada?",
+  "stop": "Para la partida",
+  "settings": "Configuració",
+  "pictures": "Mostra imatges",
+  "layout": "Orientació de la pantalla",
+  "layout_auto": "Segons la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horitzontal",
+  "score": "Kalaha (tu – Emkay)",
+  "level": "Nivell"
+ }
+}

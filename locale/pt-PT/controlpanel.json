@@ -1,0 +1,22 @@
+{
+ "kalaha.title": "Kalaha",
+ "kalaha.game": "O jogo",
+ "kalaha.none": "Nenhum jogo guardado – diz jogar para começar um.",
+ "kalaha.playing": "O jogo está a decorrer.",
+ "kalaha.play": "Jogar no dispositivo",
+ "kalaha.started": "Começa no dispositivo.",
+ "kalaha.reset": "Começar de novo",
+ "kalaha.was_reset": "O jogo guardado foi apagado.",
+ "kalaha.confirm_reset": "Apagar o jogo guardado?",
+ "kalaha.stop": "Parar o jogo",
+ "kalaha.settings": "Definições",
+ "kalaha.pictures": "Mostrar imagens",
+ "kalaha.layout": "Orientação do ecrã",
+ "kalaha.layout_auto": "Como o ecrã está",
+ "kalaha.layout_portrait": "Retrato",
+ "kalaha.layout_landscape": "Paisagem",
+ "kalaha.score": "Kalaha (tu – Emkay)",
+ "kalaha.level": "Nível",
+ "kalaha.intro": "Kalaha contra a Emkay com a voz: diz que cova escolhes, e a Emkay mostra no ecrã para onde vai cada semente, e joga o outro lado. Joga no ecrã ou no teu próprio tabuleiro - semeia as sementes da Emkay como ela disser. Diz \"jogar Kalaha\".",
+ "kalaha.rules": "Regras • Duas filas de seis covas e um kalaha em cada ponta. As tuas covas são de 1 a 6, da esquerda para a direita do teu lado; as da Emkay de 7 a 12, do outro lado. • Pega em todas as sementes de uma das tuas covas e semeia-as uma a uma nas covas seguintes à volta do tabuleiro - também no teu kalaha, nunca no da Emkay. • Se a última semente cair no teu kalaha, jogas outra vez. • Se a última semente cair numa cova vazia do teu lado e houver sementes na cova em frente, essas e a última semente vão para o teu kalaha. • Quando um lado fica vazio, o jogo acaba: as sementes que restam ficam para quem as tem do seu lado. Ganha quem tiver mais sementes. • Num tabuleiro a sério: semeia as sementes da Emkay como ela disser - o ecrã mostra para onde vai cada semente."
+}

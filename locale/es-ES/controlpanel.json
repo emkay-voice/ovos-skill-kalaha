@@ -1,0 +1,22 @@
+{
+ "kalaha.title": "Kalaha",
+ "kalaha.game": "La partida",
+ "kalaha.none": "No hay partida guardada – di juega para empezar una.",
+ "kalaha.playing": "La partida está en curso.",
+ "kalaha.play": "Jugar en el dispositivo",
+ "kalaha.started": "Empieza en el dispositivo.",
+ "kalaha.reset": "Empezar de nuevo",
+ "kalaha.was_reset": "La partida guardada se ha borrado.",
+ "kalaha.confirm_reset": "¿Borrar la partida guardada?",
+ "kalaha.stop": "Parar la partida",
+ "kalaha.settings": "Ajustes",
+ "kalaha.pictures": "Mostrar imágenes",
+ "kalaha.layout": "Orientación de la pantalla",
+ "kalaha.layout_auto": "Según la pantalla",
+ "kalaha.layout_portrait": "Vertical",
+ "kalaha.layout_landscape": "Horizontal",
+ "kalaha.score": "Kalaha (tú – Emkay)",
+ "kalaha.level": "Nivel",
+ "kalaha.intro": "Kalaha contra Emkay con la voz: di qué hoyo coges, y Emkay muestra en la pantalla dónde va cada piedra, y juega el otro lado. Juega en la pantalla o en tu propio tablero - siembra las piedras de Emkay como diga. Di \"juega al Kalaha\".",
+ "kalaha.rules": "Reglas • Dos filas de seis hoyos y un kalaha en cada extremo. Tus hoyos son del 1 al 6, de izquierda a derecha en tu lado; los de Emkay del 7 al 12, en el otro lado. • Coge todas las piedras de uno de tus hoyos y siémbralas una a una en los hoyos siguientes alrededor del tablero - también en tu propio kalaha, nunca en el de Emkay. • Si la última piedra cae en tu propio kalaha, vuelves a jugar. • Si la última piedra cae en un hoyo vacío de tu lado y hay piedras en el hoyo de enfrente, esas y la última piedra van a tu kalaha. • Cuando un lado se queda vacío, se acaba la partida: las piedras que quedan son para quien las tiene en su lado. Gana quien tenga más piedras. • En un tablero de verdad: siembra las piedras de Emkay como diga - la pantalla muestra dónde va cada piedra."
+}

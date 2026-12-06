@@ -1,0 +1,27 @@
+{
+  "skill_id": "ovos-skill-kalaha.emkay-voice",
+  "source": "https://github.com/emkay-voice/ovos-skill-kalaha",
+  "package_name": "ovos-skill-kalaha",
+  "pip_spec": "ovos-skill-kalaha",
+  "license": "Apache-2.0",
+  "author": "emkay-voice",
+  "name": "Kalaha",
+  "description": "Kalaha gegen Emkay per Stimme: sag, welche Mulde du nimmst, und Emkay zeigt auf dem Bildschirm, wohin jeder Stein kommt, und spielt die andere Seite. Spiel auf dem Bildschirm oder auf deinem eigenen Brett - verteile Emkays Steine, wie es sagt. Sag \"spiele Kalaha\".",
+  "examples": [
+    "spiele Kalaha",
+    "ich nehme 3",
+    "Mulde 5",
+    "wie viele Steine sind in 9",
+    "was war dein Zug",
+    "Spielstand",
+    "spiele ein leichtes Kalaha",
+    "zeig die Regeln"
+  ],
+  "tags": [
+    "emkay",
+    "game",
+    "board-game",
+    "strategy"
+  ],
+  "icon": "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+}

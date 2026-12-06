@@ -1,0 +1,161 @@
+{
+ "lang": "es",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "el juego del kalaha"
+ ],
+ "levels": {
+  "easy": [
+   "fácil",
+   "facil",
+   "para niños"
+  ],
+  "hard": [
+   "difícil",
+   "dificil"
+  ]
+ },
+ "stones": {
+  "3": [
+   "tres piedras",
+   "3 piedras"
+  ],
+  "4": [
+   "cuatro piedras",
+   "4 piedras"
+  ],
+  "5": [
+   "cinco piedras",
+   "5 piedras"
+  ],
+  "6": [
+   "seis piedras",
+   "6 piedras"
+  ]
+ },
+ "emkay_first": [
+  "empiezas tú",
+  "tú empiezas",
+  "emkay empieza"
+ ],
+ "help": [
+  "ayuda",
+  "cómo se juega",
+  "qué tengo que hacer"
+ ],
+ "score_q": [
+  "marcador",
+  "cómo vamos",
+  "quién gana",
+  "puntos"
+ ],
+ "repeat": [
+  "repite",
+  "dilo otra vez",
+  "qué has hecho",
+  "cuál fue tu jugada",
+  "tu jugada"
+ ],
+ "count_q": [
+  "cuántas hay en",
+  "cuántas piedras hay en",
+  "cuántas en"
+ ],
+ "quit": [
+  "deja de jugar",
+  "sal del juego",
+  "quiero parar",
+  "pausa el juego",
+  "para el juego"
+ ],
+ "restart": [
+  "empieza de nuevo",
+  "desde el principio",
+  "juego nuevo"
+ ],
+ "rules_q": [
+  "enseña las reglas",
+  "cuáles son las reglas",
+  "las reglas",
+  "reglas"
+ ],
+ "rules_heading": "Reglas",
+ "rules_page": [
+  "Dos filas de seis hoyos y un kalaha en cada extremo. Tus hoyos son del 1 al 6, de izquierda a derecha en tu lado; los de Emkay del 7 al 12, en el otro lado.",
+  "Coge todas las piedras de uno de tus hoyos y siémbralas una a una en los hoyos siguientes alrededor del tablero - también en tu propio kalaha, nunca en el de Emkay.",
+  "Si la última piedra cae en tu propio kalaha, vuelves a jugar.",
+  "Si la última piedra cae en un hoyo vacío de tu lado y hay piedras en el hoyo de enfrente, esas y la última piedra van a tu kalaha.",
+  "Cuando un lado se queda vacío, se acaba la partida: las piedras que quedan son para quien las tiene en su lado. Gana quien tenga más piedras.",
+  "En un tablero de verdad: siembra las piedras de Emkay como diga - la pantalla muestra dónde va cada piedra."
+ ],
+ "say": {
+  "intro": "¡Bienvenido al Kalaha!",
+  "welcome_back": "Bienvenido de nuevo al Kalaha.",
+  "bye": "La partida está guardada. Di juega al Kalaha para seguir.",
+  "rules": "{stones} piedras en cada hoyo. Tus hoyos son del 1 al 6, los míos del 7 al 12, y las piedras van alrededor del tablero en el mismo sentido. ¿Juegas en un tablero de verdad? Entonces siembra mis piedras como yo diga.",
+  "your_turn": "Tu turno: ¿qué hoyo coges?",
+  "hole": "el hoyo {n}",
+  "your_store": "tu kalaha",
+  "my_store": "mi kalaha",
+  "you_take": "Coges el hoyo {hole}, {n} piedras. La última cae en {last}.",
+  "i_take": "Cojo el hoyo {hole}, {n} piedras. La última cae en {last}.",
+  "you_capture": "¡Capturas mis {n} piedras del hoyo {hole} - {total} a tu kalaha!",
+  "i_capture": "¡Capturo tus {n} piedras del hoyo {hole} - {total} a mi kalaha!",
+  "you_again": "En tu propio kalaha - ¡vuelves a jugar!",
+  "i_again": "En mi propio kalaha - vuelvo a jugar.",
+  "score": "Tienes {you} en tu kalaha, yo tengo {me}.",
+  "end_won": "Un lado está vacío - se acabó la partida. Tú tienes {you}, yo tengo {me}. ¡Has ganado! ¡Bien jugado!",
+  "end_lost": "Un lado está vacío - se acabó la partida. Tú tienes {you}, yo tengo {me}. Esta vez he ganado yo - di juego nuevo para otra.",
+  "end_draw": "Un lado está vacío - se acabó la partida. {you} cada uno - ¡empate!",
+  "say_hole": "Di uno de tus hoyos, del 1 al 6.",
+  "not_yours": "El hoyo {hole} es mío - los tuyos son del 1 al 6.",
+  "empty": "El hoyo {hole} está vacío. Coge otro.",
+  "count": "Hay {n} piedras en el hoyo {hole}.",
+  "help": "Di el hoyo que coges, del 1 al 6. Pregunta cuántas piedras hay en un hoyo, cómo va el marcador, o cuál fue mi jugada."
+ },
+ "panel": {
+  "you": "Tú",
+  "emkay": "Emkay",
+  "your_turn": "Tu turno",
+  "won": "¡Has ganado!",
+  "lost": "Emkay ha ganado",
+  "draw": "Empate"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha contra Emkay con la voz: di qué hoyo coges, y Emkay muestra en la pantalla dónde va cada piedra, y juega el otro lado. Juega en la pantalla o en tu propio tablero - siembra las piedras de Emkay como diga. Di \"juega al Kalaha\".",
+  "examples": [
+   "juega al Kalaha",
+   "cojo el 3",
+   "hoyo 5",
+   "cuántas piedras hay en el 9",
+   "cuál fue tu jugada",
+   "marcador",
+   "juega a un Kalaha fácil",
+   "enseña las reglas"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "La partida",
+  "none": "No hay partida guardada – di juega para empezar una.",
+  "playing": "La partida está en curso.",
+  "play": "Jugar en el dispositivo",
+  "started": "Empieza en el dispositivo.",
+  "reset": "Empezar de nuevo",
+  "was_reset": "La partida guardada se ha borrado.",
+  "confirm_reset": "¿Borrar la partida guardada?",
+  "stop": "Parar la partida",
+  "settings": "Ajustes",
+  "pictures": "Mostrar imágenes",
+  "layout": "Orientación de la pantalla",
+  "layout_auto": "Según la pantalla",
+  "layout_portrait": "Vertical",
+  "layout_landscape": "Horizontal",
+  "score": "Kalaha (tú – Emkay)",
+  "level": "Nivel"
+ }
+}

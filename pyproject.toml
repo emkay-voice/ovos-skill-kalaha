@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-skill-kalaha"
+version = "0.1.0a1"
+description = "Kalaha against Emkay by voice: say which hole you take, Emkay shows where the stones go and plays the other side. With pictures. Made for Emkay, works on any OpenVoiceOS."
+readme = "README.md"
+license = {text = "Apache-2.0"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "skill", "voice", "assistant", "game", "board game", "emkay", "kalaha", "mancala", "strategy"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "License :: OSI Approved :: Apache Software License",
+    "Intended Audience :: End Users/Desktop",
+    "Programming Language :: Python :: 3",
+    "Topic :: Games/Entertainment :: Board Games",
+    "Topic :: Multimedia :: Sound/Audio :: Speech",
+]
+dependencies = [
+    "ovos-workshop>=0.0.15,<10.0.0",
+]
+
+[project.optional-dependencies]
+test = ["pytest"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-skill-kalaha"
+Issues = "https://github.com/emkay-voice/ovos-skill-kalaha/issues"
+Emkay = "https://github.com/emkay-voice/emkay"
+Icon = "https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png"
+
+[project.entry-points."opm.skill"]
+"ovos-skill-kalaha.emkay-voice" = "ovos_skill_kalaha:KalahaSkill"
+
+[tool.setuptools]
+packages = ["ovos_skill_kalaha"]
+
+[tool.setuptools.package-dir]
+ovos_skill_kalaha = ""
+
+[tool.setuptools.package-data]
+ovos_skill_kalaha = ["locale/**/*", "*.json", "*.png", "*.svg"]

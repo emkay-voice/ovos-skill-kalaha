@@ -1,0 +1,159 @@
+{
+ "lang": "it",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "il gioco del kalaha"
+ ],
+ "levels": {
+  "easy": [
+   "facile",
+   "per bambini"
+  ],
+  "hard": [
+   "difficile"
+  ]
+ },
+ "stones": {
+  "3": [
+   "tre semi",
+   "3 semi"
+  ],
+  "4": [
+   "quattro semi",
+   "4 semi"
+  ],
+  "5": [
+   "cinque semi",
+   "5 semi"
+  ],
+  "6": [
+   "sei semi",
+   "6 semi"
+  ]
+ },
+ "emkay_first": [
+  "inizi tu",
+  "comincia tu",
+  "emkay inizia"
+ ],
+ "help": [
+  "aiuto",
+  "come si gioca",
+  "cosa devo fare"
+ ],
+ "score_q": [
+  "punteggio",
+  "come siamo",
+  "chi vince",
+  "punti"
+ ],
+ "repeat": [
+  "ripeti",
+  "dillo ancora",
+  "cosa hai fatto",
+  "qual era la tua mossa",
+  "la tua mossa"
+ ],
+ "count_q": [
+  "quanti ce ne sono in",
+  "quanti semi ci sono in",
+  "quanti in"
+ ],
+ "quit": [
+  "smetti di giocare",
+  "esci dal gioco",
+  "voglio smettere",
+  "metti in pausa il gioco",
+  "ferma il gioco"
+ ],
+ "restart": [
+  "ricomincia",
+  "dall'inizio",
+  "nuova partita"
+ ],
+ "rules_q": [
+  "mostra le regole",
+  "quali sono le regole",
+  "le regole",
+  "regole"
+ ],
+ "rules_heading": "Regole",
+ "rules_page": [
+  "Due file di sei buche e un kalaha a ogni estremità. Le tue buche sono da 1 a 6, da sinistra a destra dal tuo lato; quelle di Emkay da 7 a 12, dall'altro lato.",
+  "Prendi tutti i semi di una tua buca e seminali uno alla volta nelle buche successive intorno al tavoliere - anche nel tuo kalaha, mai in quello di Emkay.",
+  "Se l'ultimo seme cade nel tuo kalaha, giochi ancora.",
+  "Se l'ultimo seme cade in una buca vuota dal tuo lato e di fronte ci sono semi, quelli e l'ultimo seme vanno nel tuo kalaha.",
+  "Quando un lato è vuoto, la partita è finita: i semi rimasti vanno a chi li ha dal suo lato. Vince chi ha più semi.",
+  "Su un tavoliere vero: semina i semi di Emkay come dice - lo schermo mostra dove va ogni seme."
+ ],
+ "say": {
+  "intro": "Benvenuto a Kalaha!",
+  "welcome_back": "Bentornato a Kalaha.",
+  "bye": "La partita è salvata. Di' gioca a Kalaha per continuare.",
+  "rules": "{stones} semi in ogni buca. Le tue buche sono da 1 a 6, le mie da 7 a 12, e i semi girano intorno al tavoliere nello stesso verso. Giochi su un tavoliere vero? Allora semina i miei semi come dico io.",
+  "your_turn": "Tocca a te: che buca prendi?",
+  "hole": "buca {n}",
+  "your_store": "kalaha tuo",
+  "my_store": "kalaha mio",
+  "you_take": "Prendi la buca {hole}, {n} semi. L'ultimo finisce in {last}.",
+  "i_take": "Prendo la buca {hole}, {n} semi. L'ultimo finisce in {last}.",
+  "you_capture": "Catturi i miei {n} semi della buca {hole} - {total} nel tuo kalaha!",
+  "i_capture": "Catturo i tuoi {n} semi della buca {hole} - {total} nel mio kalaha!",
+  "you_again": "Nel tuo kalaha - giochi ancora!",
+  "i_again": "Nel mio kalaha - gioco ancora.",
+  "score": "Hai {you} nel tuo kalaha, io ne ho {me}.",
+  "end_won": "Un lato è vuoto - la partita è finita. Tu hai {you}, io ho {me}. Hai vinto! Ben giocato!",
+  "end_lost": "Un lato è vuoto - la partita è finita. Tu hai {you}, io ho {me}. Stavolta ho vinto io - di' nuova partita per un'altra.",
+  "end_draw": "Un lato è vuoto - la partita è finita. {you} a testa - patta!",
+  "say_hole": "Di' una delle tue buche, da 1 a 6.",
+  "not_yours": "La buca {hole} è mia - le tue sono da 1 a 6.",
+  "empty": "La buca {hole} è vuota. Prendine un'altra.",
+  "count": "Nella buca {hole} ci sono {n} semi.",
+  "help": "Di' la buca che prendi, da 1 a 6. Chiedi quanti semi ci sono in una buca, il punteggio, o qual era la mia mossa."
+ },
+ "panel": {
+  "you": "Tu",
+  "emkay": "Emkay",
+  "your_turn": "Tocca a te",
+  "won": "Hai vinto!",
+  "lost": "Emkay ha vinto",
+  "draw": "Patta"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha contro Emkay con la voce: di' quale buca prendi, ed Emkay mostra sullo schermo dove va ogni seme, e gioca l'altro lato. Gioca sullo schermo o sul tuo tavoliere - semina i semi di Emkay come dice. Di' \"gioca a Kalaha\".",
+  "examples": [
+   "gioca a Kalaha",
+   "prendo la 3",
+   "buca 5",
+   "quanti semi ci sono in 9",
+   "qual era la tua mossa",
+   "punteggio",
+   "gioca a un Kalaha facile",
+   "mostra le regole"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "La partita",
+  "none": "Nessuna partita salvata – di' gioca per iniziarne una.",
+  "playing": "La partita è in corso.",
+  "play": "Gioca sul dispositivo",
+  "started": "Parte sul dispositivo.",
+  "reset": "Ricomincia",
+  "was_reset": "La partita salvata è stata eliminata.",
+  "confirm_reset": "Eliminare la partita salvata?",
+  "stop": "Ferma la partita",
+  "settings": "Impostazioni",
+  "pictures": "Mostra immagini",
+  "layout": "Orientamento dello schermo",
+  "layout_auto": "Come sta lo schermo",
+  "layout_portrait": "Verticale",
+  "layout_landscape": "Orizzontale",
+  "score": "Kalaha (tu – Emkay)",
+  "level": "Livello"
+ }
+}

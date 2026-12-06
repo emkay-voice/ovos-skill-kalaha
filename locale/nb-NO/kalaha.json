@@ -1,0 +1,161 @@
+{
+ "lang": "nb",
+ "title": "Kalaha",
+ "names": [
+  "kalaha",
+  "kalah",
+  "mancala",
+  "kalahaspillet"
+ ],
+ "levels": {
+  "easy": [
+   "lett",
+   "enkel",
+   "for barn"
+  ],
+  "hard": [
+   "vanskelig",
+   "vrien"
+  ]
+ },
+ "stones": {
+  "3": [
+   "tre steiner",
+   "3 steiner"
+  ],
+  "4": [
+   "fire steiner",
+   "4 steiner"
+  ],
+  "5": [
+   "fem steiner",
+   "5 steiner"
+  ],
+  "6": [
+   "seks steiner",
+   "6 steiner"
+  ]
+ },
+ "emkay_first": [
+  "du starter",
+  "du begynner",
+  "emkay starter"
+ ],
+ "help": [
+  "hjelp",
+  "hvordan spiller man",
+  "hva skal jeg gjøre"
+ ],
+ "score_q": [
+  "stillingen",
+  "hvordan går det",
+  "hvem leder",
+  "poeng"
+ ],
+ "repeat": [
+  "gjenta",
+  "si det igjen",
+  "hva gjorde du",
+  "hva var trekket ditt",
+  "trekket ditt"
+ ],
+ "count_q": [
+  "hvor mange er det i",
+  "hvor mange steiner er det i",
+  "hvor mange i"
+ ],
+ "quit": [
+  "slutt å spille",
+  "avslutt spillet",
+  "jeg vil slutte",
+  "pause spillet",
+  "stopp spillet"
+ ],
+ "restart": [
+  "begynn på nytt",
+  "fra begynnelsen",
+  "nytt spill"
+ ],
+ "rules_q": [
+  "vis reglene",
+  "hva er reglene",
+  "reglene",
+  "regler"
+ ],
+ "rules_heading": "Regler",
+ "rules_page": [
+  "To rader med seks groper og en kalaha i hver ende. Gropene dine er 1 til 6, fra venstre mot høyre på din side; Emkays er 7 til 12 på den andre siden.",
+  "Ta alle steinene fra en av gropene dine og legg dem én og én i de neste gropene rundt brettet - også i din egen kalaha, men aldri i Emkays.",
+  "Lander den siste steinen i din egen kalaha, får du en tur til.",
+  "Lander den siste steinen i en tom grop på din side, og det er steiner i gropen rett overfor, går de og den siste steinen i kalahaen din.",
+  "Når den ene siden er tom, er spillet slutt: steinene som er igjen, går til den som har dem på sin side. Flest steiner vinner.",
+  "På et ekte brett: legg Emkays steiner slik den sier - skjermen viser hvor hver stein skal."
+ ],
+ "say": {
+  "intro": "Velkommen til Kalaha!",
+  "welcome_back": "Velkommen tilbake til Kalaha.",
+  "bye": "Spillet er lagret. Si spill Kalaha for å fortsette.",
+  "rules": "{stones} steiner i hver grop. Gropene dine er 1 til 6, mine er 7 til 12, og steinene går rundt brettet samme vei. Spiller du på et ekte brett? Legg da steinene mine slik jeg sier.",
+  "your_turn": "Din tur: hvilken grop tar du?",
+  "hole": "grop {n}",
+  "your_store": "kalahaen din",
+  "my_store": "kalahaen min",
+  "you_take": "Du tar grop {hole}, {n} steiner. Den siste lander i {last}.",
+  "i_take": "Jeg tar grop {hole}, {n} steiner. Den siste lander i {last}.",
+  "you_capture": "Du fanger mine {n} steiner i grop {hole} - {total} i kalahaen din!",
+  "i_capture": "Jeg fanger dine {n} steiner i grop {hole} - {total} i kalahaen min!",
+  "you_again": "I din egen kalaha - du tar en tur til!",
+  "i_again": "I min egen kalaha - jeg tar en tur til.",
+  "score": "Du har {you} i kalahaen din, jeg har {me}.",
+  "end_won": "Den ene siden er tom - spillet er slutt. Du har {you}, jeg har {me}. Du vant! Godt spilt!",
+  "end_lost": "Den ene siden er tom - spillet er slutt. Du har {you}, jeg har {me}. Denne gangen vant jeg - si nytt spill for et til.",
+  "end_draw": "Den ene siden er tom - spillet er slutt. {you} hver - uavgjort!",
+  "say_hole": "Si en av gropene dine, 1 til 6.",
+  "not_yours": "Grop {hole} er min - dine er 1 til 6.",
+  "empty": "Grop {hole} er tom. Ta en annen.",
+  "count": "Det er {n} steiner i grop {hole}.",
+  "help": "Si gropen du tar, 1 til 6. Spør hvor mange steiner det er i en grop, hvordan stillingen er, eller hva trekket mitt var."
+ },
+ "panel": {
+  "you": "Du",
+  "emkay": "Emkay",
+  "your_turn": "Din tur",
+  "won": "Du vant!",
+  "lost": "Emkay vant",
+  "draw": "Uavgjort"
+ },
+ "store": {
+  "name": "Kalaha",
+  "description": "Kalaha mot Emkay med stemmen: si hvilken grop du tar, så viser Emkay på skjermen hvor hver stein lander, og spiller den andre siden. Spill på skjermen eller på ditt eget brett - legg Emkays steiner slik den sier. Si \"spill Kalaha\".",
+  "examples": [
+   "spill Kalaha",
+   "jeg tar 3",
+   "grop 5",
+   "hvor mange steiner er det i 9",
+   "hva var trekket ditt",
+   "stillingen",
+   "spill en lett Kalaha",
+   "vis reglene"
+  ]
+ },
+ "cp": {
+  "title": "Kalaha",
+  "game": "Spillet",
+  "none": "Ingen lagret spill – si spill for å starte et.",
+  "playing": "Spillet er i gang nå.",
+  "play": "Spill på enheten",
+  "started": "Det starter på enheten.",
+  "reset": "Begynn på nytt",
+  "was_reset": "Det lagrede spillet er borte.",
+  "confirm_reset": "Kaste det lagrede spillet?",
+  "stop": "Stopp spillet",
+  "settings": "Innstillinger",
+  "pictures": "Vis bilder",
+  "layout": "Skjermretning",
+  "layout_auto": "Slik skjermen står",
+  "layout_portrait": "Stående",
+  "layout_landscape": "Liggende",
+  "score": "Kalaha (du – Emkay)",
+  "level": "Nivå"
+ }
+}
