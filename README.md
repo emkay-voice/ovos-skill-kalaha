@@ -1,4 +1,4 @@
-# <img src='icon.png' card_color='#365314' width='50' height='50' style='vertical-align:bottom'/> Kalaha
+# <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/icon.png' card_color='#365314' width='50' height='50' style='vertical-align:bottom'/> Kalaha
 
 **Kalaha against Emkay, by voice.** The holes are numbered round the board the way the stones go:
 yours 1 to 6, Emkay's 7 to 12. Say the hole you take – *"I take 3"* – and Emkay tells where the
@@ -6,7 +6,7 @@ last stone lands, while the screen shows where every stone went. Then Emkay take
 own. Play on the screen – or on your own board, and sow Emkay's stones as it says. Made for
 [Emkay](https://emkay.ai), works on any OpenVoiceOS.
 
-<img src='screenshot.png' alt='Kalaha on a lying screen' height='300'/> <img src='screenshot-portrait.png' alt='Kalaha on a standing screen' height='300'/>
+<img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/screenshot.png' alt='Kalaha on a lying screen' height='300'/> <img src='https://raw.githubusercontent.com/emkay-voice/ovos-skill-kalaha/main/screenshot-portrait.png' alt='Kalaha on a standing screen' height='300'/>
 
 ## Examples
 

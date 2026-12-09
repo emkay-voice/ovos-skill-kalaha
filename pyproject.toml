@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-skill-kalaha"
-version = "0.1.0a3"
+version = "0.1.0a4"
 description = "Kalaha against Emkay by voice: say which hole you take, Emkay shows where the stones go and plays the other side. With pictures. Made for Emkay, works on any OpenVoiceOS."
 readme = "README.md"
 license = {text = "Apache-2.0"}
